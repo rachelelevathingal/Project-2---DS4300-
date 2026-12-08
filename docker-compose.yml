@@ -12,7 +12,7 @@ services:
       - postgres_data:/var/lib/postgresql/data
 
   mongodb:
-    image: mongo:7
+    image: mongo:7docker compose ps
     container_name: ds4300-mongodb
     ports:
       - "127.0.0.1:27017:27017"
