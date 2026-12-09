@@ -1,5 +1,8 @@
 """
-REST Countries v5: raw/countries/<date>/countries_page*.json -> silver Iceberg tables
+REST Countries v5: raw/countries/<date>/ -> silver Iceberg tables
+
+Reads either countries.jsonl (one country per line, as exported from MongoDB in Step 3) or the
+original API pages countries_page*.json ({"data": {"objects": [...]}}).
 
 Parent (one row per country, nested objects flattened into columns):
   countries            alpha_3, names, region/subregion, landlocked, population, area, classification,
@@ -15,7 +18,7 @@ Child tables (arrays / keyed objects exploded, each keyed by alpha_3):
 """
 from pyspark.sql import functions as F, types as T
 
-from common import (read_raw_json, raw_dir, safe_col, has_path, get_type, flatten_struct, snake,
+from common import (read_raw_json, raw_dir, list_files, safe_col, has_path, get_type, flatten_struct, snake,
                     norm_code, norm_name, clean_text, dedupe, drop_null_keys, write_iceberg, ISO3)
 
 DS = "countries"
@@ -45,9 +48,17 @@ def clean_countries(spark, log):
     folder = raw_dir(spark, DS)
     print(f"\n== REST Countries  ({folder})")
 
-    pages = read_raw_json(spark, folder, "countries_page*.json")
-    log.add(DS, "countries_raw", "page_files", pages.count())
-    c = pages.select(F.explode("data.objects").alias("c"))
+    files = list_files(spark, folder)
+    if any(f.lower().endswith(".jsonl") for f in files):
+        lines = read_raw_json(spark, folder, "*.jsonl", multi_line=False)
+        # MongoDB adds an _id ({"$oid": ...}); it is a load artifact, not country data
+        keep = [x for x in lines.columns if x not in ("_id", "_corrupt_record")]
+        c = lines.select(F.struct(*[F.col(f"`{x}`") for x in keep]).alias("c"))
+        log.add(DS, "countries_raw", "source_format", 0, "jsonl")
+    else:
+        pages = read_raw_json(spark, folder, "countries_page*.json")
+        log.add(DS, "countries_raw", "page_files", pages.count())
+        c = pages.select(F.explode("data.objects").alias("c"))
     n_raw = c.count()
     log.add(DS, "countries_raw", "raw_records", n_raw)
 

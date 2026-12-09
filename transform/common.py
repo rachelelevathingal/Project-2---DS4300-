@@ -12,7 +12,7 @@ Settings (environment variables, all optional except S3_BUCKET):
   RAW_ROOT        where the bronze layer lives       default: s3a://$S3_BUCKET/raw
   RAW_DATE        which raw/<dataset>/<date_loaded>/ folder to read      default: newest date folder per dataset
   NAMESPACE       Glue database for the cleaned tables                   default: silver
-  NAMESPACE_LOCATION  S3 location for that database (Floci requires one) default: s3://warehouse/$NAMESPACE
+  NAMESPACE_LOCATION  S3 location for that database (Floci requires one) default: s3://$S3_BUCKET/$NAMESPACE
   WDI_DIR / HDI_DIR / COUNTRIES_DIR   dataset folder names under raw/   defaults: wdi / hdi / countries
   HDI_ENCODING    character set of the HDR csv        default: UTF-8
   CATALOG_TYPE    floci (default: use the container's preconfigured `glue` catalog)
@@ -44,7 +44,8 @@ BUCKET = env("S3_BUCKET")
 CATALOG_TYPE = env("CATALOG_TYPE", "floci").lower()
 CATALOG = env("CATALOG", "glue" if CATALOG_TYPE == "floci" else "lake")
 NAMESPACE = env("NAMESPACE", "silver")
-NAMESPACE_LOCATION = env("NAMESPACE_LOCATION", f"s3://warehouse/{NAMESPACE}")
+NAMESPACE_LOCATION = env("NAMESPACE_LOCATION",
+                         f"s3://{BUCKET}/{NAMESPACE}" if BUCKET else f"s3://warehouse/{NAMESPACE}")
 RAW_ROOT = env("RAW_ROOT", f"s3a://{BUCKET}/raw" if BUCKET else None)
 WAREHOUSE = env("WAREHOUSE", (f"s3://{BUCKET}/silver" if CATALOG_TYPE == "glue" else f"s3a://{BUCKET}/silver")
                 if BUCKET else None)
@@ -125,6 +126,29 @@ def raw_dir(spark: SparkSession, dataset: str) -> str:
     return f"{base}/{dates[-1]}"
 
 
+def list_files(spark: SparkSession, folder: str) -> list:
+    """Names of every file under folder (recursive), e.g. ['wdi.csv', 'manifest.json']."""
+    jvm = spark._jvm
+    path = jvm.org.apache.hadoop.fs.Path(folder)
+    fs = path.getFileSystem(spark._jsc.hadoopConfiguration())
+    if not fs.exists(path):
+        return []
+    it = fs.listFiles(path, True)
+    names = []
+    while it.hasNext():
+        names.append(it.next().getPath().getName())
+    return names
+
+
+def first_match(names: list, patterns: list):
+    """First file name matching any of the regex patterns (tried in order), or None."""
+    for pat in patterns:
+        for n in names:
+            if re.fullmatch(pat, n, flags=re.IGNORECASE):
+                return n
+    return None
+
+
 def read_raw_csv(spark, folder, file_glob, encoding="UTF-8") -> DataFrame:
     """Read every CSV matching file_glob anywhere under folder, all columns as strings.
     Types are set explicitly afterwards -- no inferSchema guessing."""
@@ -139,9 +163,10 @@ def read_raw_csv(spark, folder, file_glob, encoding="UTF-8") -> DataFrame:
             .csv(folder))
 
 
-def read_raw_json(spark, folder, file_glob) -> DataFrame:
+def read_raw_json(spark, folder, file_glob, multi_line=True) -> DataFrame:
+    """multi_line=True for one JSON document per file (API pages); False for JSON Lines (.jsonl)."""
     return (spark.read
-            .option("multiLine", True)
+            .option("multiLine", multi_line)
             .option("recursiveFileLookup", True)
             .option("pathGlobFilter", file_glob)
             .json(folder))

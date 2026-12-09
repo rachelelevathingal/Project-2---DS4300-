@@ -8,7 +8,7 @@ UNDP Human Development Report composite indices: raw/hdi/<date>/ -> silver Icebe
 import re
 from pyspark.sql import functions as F
 
-from common import (read_raw_csv, raw_dir, tidy_columns, norm_code, norm_name, clean_text,
+from common import (read_raw_csv, raw_dir, list_files, first_match, tidy_columns, norm_code, norm_name, clean_text,
                     dedupe, drop_null_keys, write_iceberg, ISO3, HDI_ENCODING)
 
 DS = "hdi"
@@ -19,7 +19,11 @@ def clean_hdi(spark, log):
     folder = raw_dir(spark, DS)
     print(f"\n== HDI  ({folder})")
 
-    raw = tidy_columns(read_raw_csv(spark, folder, "HDR*.csv", encoding=HDI_ENCODING))
+    files = list_files(spark, folder)
+    file_name = first_match(files, [r"hdi\.csv", r"HDR.*\.csv", r".*\.csv"])
+    if not file_name:
+        raise FileNotFoundError(f"No HDI csv in {folder}; found {files}")
+    raw = tidy_columns(read_raw_csv(spark, folder, file_name, encoding=HDI_ENCODING))
     n_raw = raw.count()
     log.add(DS, "hdi_raw", "raw_rows", n_raw)
 

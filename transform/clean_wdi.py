@@ -1,6 +1,9 @@
 """
 World Development Indicators: raw/wdi/<date>/ -> silver Iceberg tables
 
+Step 3 may load only the main indicator file (wdi.csv / WDICSV.csv). wdi_country and wdi_series are
+built only if WDICountry.csv / WDISeries.csv are also in the raw folder; otherwise they are skipped.
+
   wdi_country     one row per WDI code (countries AND aggregates such as WLD, SSF, HIC; is_aggregate flags them)
   wdi_series      one row per indicator code (name, topic, definition, unit)
   wdi_indicators  long fact table: country_code, indicator_code, year, value  (empty cells dropped)
@@ -8,7 +11,7 @@ World Development Indicators: raw/wdi/<date>/ -> silver Iceberg tables
 import re
 from pyspark.sql import functions as F
 
-from common import (read_raw_csv, raw_dir, tidy_columns, pick, norm_code, norm_name, clean_text,
+from common import (read_raw_csv, raw_dir, list_files, first_match, tidy_columns, pick, norm_code, norm_name, clean_text,
                     dedupe, drop_null_keys, write_iceberg, ISO3)
 
 DS = "wdi"
@@ -18,8 +21,26 @@ def clean_wdi(spark, log):
     folder = raw_dir(spark, DS)
     print(f"\n== WDI  ({folder})")
 
-    # ---------------------------------------------------------------- WDICountry.csv
-    raw = tidy_columns(read_raw_csv(spark, folder, "WDICountry.csv"))
+    files = list_files(spark, folder)
+    main_file = first_match(files, [r"WDICSV\.csv", r"wdi\.csv", r"wdi.*\.csv"])
+    country_file = first_match(files, [r"WDICountry\.csv"])
+    series_file = first_match(files, [r"WDISeries\.csv"])
+    if not main_file:
+        raise FileNotFoundError(f"No WDI data csv in {folder}; found {files}")
+
+    if country_file:
+        clean_wdi_country(spark, log, folder, country_file)
+    else:
+        log.add(DS, "wdi_country", "skipped_file_not_in_bronze", 0, "WDICountry.csv")
+    if series_file:
+        clean_wdi_series(spark, log, folder, series_file)
+    else:
+        log.add(DS, "wdi_series", "skipped_file_not_in_bronze", 0, "WDISeries.csv")
+    clean_wdi_indicators(spark, log, folder, main_file)
+
+
+def clean_wdi_country(spark, log, folder, file_name):
+    raw = tidy_columns(read_raw_csv(spark, folder, file_name))
     log.add(DS, "wdi_country", "raw_rows", raw.count())
     country = raw.select(*pick(raw, {
         "country_code": ("country_code", "string"),
@@ -52,8 +73,10 @@ def clean_wdi(spark, log):
     log.add(DS, "wdi_country", "non_iso3_codes", country.filter(~F.col("country_code").rlike(ISO3)).count())
     write_iceberg(country, "wdi_country", log, DS)
 
-    # ---------------------------------------------------------------- WDISeries.csv
-    raw = tidy_columns(read_raw_csv(spark, folder, "WDISeries.csv"))
+
+
+def clean_wdi_series(spark, log, folder, file_name):
+    raw = tidy_columns(read_raw_csv(spark, folder, file_name))
     log.add(DS, "wdi_series", "raw_rows", raw.count())
     series = raw.select(*pick(raw, {
         "series_code": ("indicator_code", "string"),
@@ -73,8 +96,11 @@ def clean_wdi(spark, log):
     series = dedupe(series, ["indicator_code"], log, DS, "wdi_series")
     write_iceberg(series, "wdi_series", log, DS)
 
-    # ---------------------------------------------------------------- WDICSV.csv (wide -> long)
-    raw = read_raw_csv(spark, folder, "WDICSV.csv")
+
+
+def clean_wdi_indicators(spark, log, folder, file_name):
+    """Main WDI file, wide (one column per year) -> long (one row per country, indicator, year)."""
+    raw = read_raw_csv(spark, folder, file_name)
     year_cols = [c for c in raw.columns if re.fullmatch(r"\d{4}", c.strip())]
     raw = raw.select(
         F.col("`Country Code`").alias("country_code"),

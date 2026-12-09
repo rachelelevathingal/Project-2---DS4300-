@@ -20,13 +20,43 @@ services:
       - mongo_data:/data/db
 
   floci:
-    image: floci/floci:latest
+    # Same pinned build as the class repo (NU-DS4300/intro-DE-floci): Glue's Iceberg REST
+    # endpoint, which Spark needs for Iceberg tables, is not in the 2.5.0 release that
+    # "latest" points to.
+    image: floci/floci:nightly-11152026
     container_name: ds4300-floci
     ports:
       - "127.0.0.1:4566:4566"
+    environment:
+      - FLOCI_STORAGE_MODE=hybrid          # keep buckets + catalog across `docker compose restart`
+      - FLOCI_DEFAULT_ACCOUNT_ID=000000000000
+      - AWS_DEFAULT_REGION=us-east-1
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock   # Floci runs Athena as a sidecar container
+
+  # Spark 3.5 + Iceberg, configured for Floci (spark/ folder copied from the class repo).
+  # Step 4: docker exec spark-iceberg spark-submit --driver-memory 4g /home/iceberg/transform/run_transform.py
+  spark-iceberg:
+    container_name: spark-iceberg
+    build: spark/
+    depends_on:
+      floci:
+        condition: service_healthy
+    volumes:
+      - ./transform:/home/iceberg/transform
+      - ./notebooks:/home/iceberg/notebooks
+    environment:
+      - AWS_ACCESS_KEY_ID=000000000000
+      - AWS_SECRET_ACCESS_KEY=test
+      - AWS_REGION=us-east-1
+      - AWS_DEFAULT_REGION=us-east-1
+      - AWS_ENDPOINT_URL=http://floci:4566
+      - AWS_PAGER=
+      - S3_BUCKET=development-lakehouse    # the bucket extract/setup_s3.py creates
+    ports:
+      - "127.0.0.1:8888:8888"   # Jupyter
+      - "127.0.0.1:4040:4040"   # Spark UI
 
 volumes:
   postgres_data:
   mongo_data:
-
-  
