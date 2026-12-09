@@ -12,13 +12,21 @@ services:
       - postgres_data:/var/lib/postgresql/data
 
   mongodb:
-    image: mongo:7docker compose ps
+    image: mongo:7
     container_name: ds4300-mongodb
     ports:
       - "127.0.0.1:27017:27017"
     volumes:
       - mongo_data:/data/db
 
+  floci:
+    image: floci/floci:latest
+    container_name: ds4300-floci
+    ports:
+      - "127.0.0.1:4566:4566"
+
 volumes:
   postgres_data:
   mongo_data:
+
+  
