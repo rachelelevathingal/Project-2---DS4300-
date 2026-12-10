@@ -45,6 +45,8 @@ services:
     volumes:
       - ./transform:/home/iceberg/transform
       - ./notebooks:/home/iceberg/notebooks
+      - ./integration:/home/iceberg/integration
+      - ./validation:/home/iceberg/validation
     environment:
       - AWS_ACCESS_KEY_ID=000000000000
       - AWS_SECRET_ACCESS_KEY=test
