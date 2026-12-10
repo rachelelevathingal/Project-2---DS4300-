@@ -1,9 +1,10 @@
+import os
 import boto3
 from datetime import datetime, timezone
 
 s3 = boto3.client(
     "s3",
-    endpoint_url="http://localhost:4566",
+    endpoint_url=os.getenv("AWS_ENDPOINT_URL", "http://localhost:4566"),
     aws_access_key_id="000000000000",
     aws_secret_access_key="test",
     region_name="us-east-1"

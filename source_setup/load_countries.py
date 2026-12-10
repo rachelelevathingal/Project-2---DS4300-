@@ -1,3 +1,4 @@
+import os
 import json
 from pathlib import Path
 from pymongo import MongoClient
@@ -25,7 +26,7 @@ for page in range(1, 4):
 print("Original country records:", len(records))
 
 # 3. Connect to MongoDB
-client = MongoClient("mongodb://localhost:27017/")
+client = MongoClient(os.getenv("MONGO_URI", "mongodb://localhost:27017/"))
 db = client["development"]
 collection = db["countries"]
 

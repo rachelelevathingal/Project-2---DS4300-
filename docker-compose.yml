@@ -10,6 +10,11 @@ services:
       - "127.0.0.1:5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U student -d development"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
 
   mongodb:
     image: mongo:7
@@ -18,6 +23,11 @@ services:
       - "127.0.0.1:27017:27017"
     volumes:
       - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
 
   floci:
     # Same pinned build as the class repo (NU-DS4300/intro-DE-floci): Glue's Iceberg REST
@@ -58,6 +68,34 @@ services:
     ports:
       - "127.0.0.1:8888:8888"   # Jupyter
       - "127.0.0.1:4040:4040"   # Spark UI
+
+  # Runs the whole pipeline once on `docker compose up`, then exits:
+  # Step 2 source setup -> Step 3 extract -> Step 4 clean -> Step 5 integrate -> Step 6 validate.
+  # Watch it with: docker compose logs -f pipeline
+  pipeline:
+    container_name: ds4300-pipeline
+    build: spark/
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mongodb:
+        condition: service_healthy
+      floci:
+        condition: service_healthy
+    volumes:
+      - ./:/home/iceberg/project
+    environment:
+      - AWS_ACCESS_KEY_ID=000000000000
+      - AWS_SECRET_ACCESS_KEY=test
+      - AWS_REGION=us-east-1
+      - AWS_DEFAULT_REGION=us-east-1
+      - AWS_ENDPOINT_URL=http://floci:4566
+      - AWS_PAGER=
+      - S3_BUCKET=development-lakehouse
+      - POSTGRES_HOST=postgres
+      - MONGO_URI=mongodb://mongodb:27017/
+    command: ["sh", "/home/iceberg/project/run_pipeline.sh"]
+    restart: "no"
 
 volumes:
   postgres_data:

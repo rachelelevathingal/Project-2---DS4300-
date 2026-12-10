@@ -1,3 +1,4 @@
+import os
 from pymongo import MongoClient
 from bson import json_util
 import boto3
@@ -5,7 +6,7 @@ import json
 from datetime import datetime, timezone
 
 # 1. Connect to MongoDB
-client = MongoClient("mongodb://localhost:27017/")
+client = MongoClient(os.getenv("MONGO_URI", "mongodb://localhost:27017/"))
 
 db = client["development"]
 collection = db["countries"]
@@ -25,7 +26,7 @@ client.close()
 # 4. Connect to Floci S3
 s3 = boto3.client(
     "s3",
-    endpoint_url="http://localhost:4566",
+    endpoint_url=os.getenv("AWS_ENDPOINT_URL", "http://localhost:4566"),
     aws_access_key_id="000000000000",
     aws_secret_access_key="test",
     region_name="us-east-1"

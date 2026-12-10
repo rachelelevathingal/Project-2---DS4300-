@@ -1,5 +1,7 @@
-# Dataset files
-data/
+# Dataset files (WDI is downloaded by the pipeline; HDI and countries are committed)
+data/*
+!data/hdi/
+!data/countries/
 *.zip
 
 # Mac system files
@@ -12,4 +14,7 @@ data/
 
 # Python temporary files
 __pycache__/
-*.pycnotebooks/
+*.pyc
+
+# Jupyter scratch notebooks
+notebooks/

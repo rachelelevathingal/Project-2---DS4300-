@@ -1,3 +1,4 @@
+import os
 import csv
 import psycopg2
 from psycopg2.extras import Json, execute_values
@@ -11,7 +12,7 @@ file_path = (
 
 # 2. Connect to PostgreSQL
 conn = psycopg2.connect(
-    host="localhost",
+    host=os.getenv("POSTGRES_HOST", "localhost"),
     port=5432,
     database="development",
     user="student",

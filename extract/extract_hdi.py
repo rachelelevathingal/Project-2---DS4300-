@@ -1,3 +1,4 @@
+import os
 import psycopg2
 import boto3
 import csv
@@ -7,7 +8,7 @@ from datetime import datetime, timezone
 
 # 1. Connect to PostgreSQL
 conn = psycopg2.connect(
-    host="localhost",
+    host=os.getenv("POSTGRES_HOST", "localhost"),
     port=5432,
     database="development",
     user="student",
@@ -39,7 +40,7 @@ writer.writerows(rows)
 # 4. Connect to Floci S3
 s3 = boto3.client(
     "s3",
-    endpoint_url="http://localhost:4566",
+    endpoint_url=os.getenv("AWS_ENDPOINT_URL", "http://localhost:4566"),
     aws_access_key_id="000000000000",
     aws_secret_access_key="test",
     region_name="us-east-1"

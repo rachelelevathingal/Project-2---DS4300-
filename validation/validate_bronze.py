@@ -1,3 +1,4 @@
+import os
 import boto3
 import psycopg2
 from pymongo import MongoClient
@@ -8,7 +9,7 @@ from datetime import datetime, timezone
 
 # Connect to PostgreSQL
 conn = psycopg2.connect(
-    host="localhost",
+    host=os.getenv("POSTGRES_HOST", "localhost"),
     port=5432,
     database="development",
     user="student",
@@ -27,7 +28,7 @@ cur.close()
 conn.close()
 
 # Connect to MongoDB
-mongo = MongoClient("mongodb://localhost:27017/")
+mongo = MongoClient(os.getenv("MONGO_URI", "mongodb://localhost:27017/"))
 
 countries_count = mongo["development"]["countries"].count_documents({})
 
@@ -43,7 +44,7 @@ source_counts = {
 # Connect to Floci S3
 s3 = boto3.client(
     "s3",
-    endpoint_url="http://localhost:4566",
+    endpoint_url=os.getenv("AWS_ENDPOINT_URL", "http://localhost:4566"),
     aws_access_key_id="000000000000",
     aws_secret_access_key="test",
     region_name="us-east-1"
