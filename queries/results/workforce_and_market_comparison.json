@@ -1,0 +1,2446 @@
+{
+    "ResultSet": {
+        "Rows": [
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "country_code"
+                    },
+                    {
+                        "VarCharValue": "country_name"
+                    },
+                    {
+                        "VarCharValue": "region"
+                    },
+                    {
+                        "VarCharValue": "subregion"
+                    },
+                    {
+                        "VarCharValue": "gdp_growth"
+                    },
+                    {
+                        "VarCharValue": "labor_participation"
+                    },
+                    {
+                        "VarCharValue": "life_expectancy"
+                    },
+                    {
+                        "VarCharValue": "hdi_2024"
+                    },
+                    {
+                        "VarCharValue": "hdi_improvement"
+                    },
+                    {
+                        "VarCharValue": "avg_fdi"
+                    },
+                    {
+                        "VarCharValue": "population"
+                    },
+                    {
+                        "VarCharValue": "languages"
+                    },
+                    {
+                        "VarCharValue": "landlocked"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "ISL"
+                    },
+                    {
+                        "VarCharValue": "Iceland"
+                    },
+                    {
+                        "VarCharValue": "Europe"
+                    },
+                    {
+                        "VarCharValue": "Northern Europe"
+                    },
+                    {
+                        "VarCharValue": "3.04"
+                    },
+                    {
+                        "VarCharValue": "75.4"
+                    },
+                    {
+                        "VarCharValue": "83.01"
+                    },
+                    {
+                        "VarCharValue": "0.974"
+                    },
+                    {
+                        "VarCharValue": "0.019"
+                    },
+                    {
+                        "VarCharValue": "-1.3"
+                    },
+                    {
+                        "VarCharValue": "397710"
+                    },
+                    {
+                        "VarCharValue": "Icelandic"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "CHE"
+                    },
+                    {
+                        "VarCharValue": "Switzerland"
+                    },
+                    {
+                        "VarCharValue": "Europe"
+                    },
+                    {
+                        "VarCharValue": "Western Europe"
+                    },
+                    {
+                        "VarCharValue": "1.89"
+                    },
+                    {
+                        "VarCharValue": "67.97"
+                    },
+                    {
+                        "VarCharValue": "84.09"
+                    },
+                    {
+                        "VarCharValue": "0.97"
+                    },
+                    {
+                        "VarCharValue": "0.014"
+                    },
+                    {
+                        "VarCharValue": "-2.75"
+                    },
+                    {
+                        "VarCharValue": "9175991"
+                    },
+                    {
+                        "VarCharValue": "French, Italian, Romansh, Swiss German"
+                    },
+                    {
+                        "VarCharValue": "true"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "NLD"
+                    },
+                    {
+                        "VarCharValue": "Netherlands"
+                    },
+                    {
+                        "VarCharValue": "Europe"
+                    },
+                    {
+                        "VarCharValue": "Western Europe"
+                    },
+                    {
+                        "VarCharValue": "1.98"
+                    },
+                    {
+                        "VarCharValue": "66.75"
+                    },
+                    {
+                        "VarCharValue": "82.3"
+                    },
+                    {
+                        "VarCharValue": "0.959"
+                    },
+                    {
+                        "VarCharValue": "0.019"
+                    },
+                    {
+                        "VarCharValue": "-0.68"
+                    },
+                    {
+                        "VarCharValue": "18192693"
+                    },
+                    {
+                        "VarCharValue": "Dutch"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "IRL"
+                    },
+                    {
+                        "VarCharValue": "Ireland"
+                    },
+                    {
+                        "VarCharValue": "Europe"
+                    },
+                    {
+                        "VarCharValue": "Northern Europe"
+                    },
+                    {
+                        "VarCharValue": "7.96"
+                    },
+                    {
+                        "VarCharValue": "63.06"
+                    },
+                    {
+                        "VarCharValue": "82.58"
+                    },
+                    {
+                        "VarCharValue": "0.955"
+                    },
+                    {
+                        "VarCharValue": "0.032"
+                    },
+                    {
+                        "VarCharValue": "13.22"
+                    },
+                    {
+                        "VarCharValue": "5525600"
+                    },
+                    {
+                        "VarCharValue": "English, Irish"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "NZL"
+                    },
+                    {
+                        "VarCharValue": "New Zealand"
+                    },
+                    {
+                        "VarCharValue": "Oceania"
+                    },
+                    {
+                        "VarCharValue": "Australia and New Zealand"
+                    },
+                    {
+                        "VarCharValue": "2.48"
+                    },
+                    {
+                        "VarCharValue": "70.23"
+                    },
+                    {
+                        "VarCharValue": "82.25"
+                    },
+                    {
+                        "VarCharValue": "0.94"
+                    },
+                    {
+                        "VarCharValue": "0.015"
+                    },
+                    {
+                        "VarCharValue": "1.54"
+                    },
+                    {
+                        "VarCharValue": "4993923"
+                    },
+                    {
+                        "VarCharValue": "English, Maori, New Zealand Sign Language"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "USA"
+                    },
+                    {
+                        "VarCharValue": "United States"
+                    },
+                    {
+                        "VarCharValue": "Americas"
+                    },
+                    {
+                        "VarCharValue": "North America"
+                    },
+                    {
+                        "VarCharValue": "2.51"
+                    },
+                    {
+                        "VarCharValue": "62.16"
+                    },
+                    {
+                        "VarCharValue": "79.46"
+                    },
+                    {
+                        "VarCharValue": "0.939"
+                    },
+                    {
+                        "VarCharValue": "0.013"
+                    },
+                    {
+                        "VarCharValue": "1.62"
+                    },
+                    {
+                        "VarCharValue": "341784857"
+                    },
+                    {
+                        "VarCharValue": "English"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "MLT"
+                    },
+                    {
+                        "VarCharValue": "Malta"
+                    },
+                    {
+                        "VarCharValue": "Europe"
+                    },
+                    {
+                        "VarCharValue": "Southern Europe"
+                    },
+                    {
+                        "VarCharValue": "6.73"
+                    },
+                    {
+                        "VarCharValue": "60.57"
+                    },
+                    {
+                        "VarCharValue": "83.47"
+                    },
+                    {
+                        "VarCharValue": "0.935"
+                    },
+                    {
+                        "VarCharValue": "0.053"
+                    },
+                    {
+                        "VarCharValue": "202.47"
+                    },
+                    {
+                        "VarCharValue": "588254"
+                    },
+                    {
+                        "VarCharValue": "English, Maltese"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "SVN"
+                    },
+                    {
+                        "VarCharValue": "Slovenia"
+                    },
+                    {
+                        "VarCharValue": "Europe"
+                    },
+                    {
+                        "VarCharValue": "Central Europe"
+                    },
+                    {
+                        "VarCharValue": "2.96"
+                    },
+                    {
+                        "VarCharValue": "58.16"
+                    },
+                    {
+                        "VarCharValue": "81.78"
+                    },
+                    {
+                        "VarCharValue": "0.935"
+                    },
+                    {
+                        "VarCharValue": "0.029"
+                    },
+                    {
+                        "VarCharValue": "2.95"
+                    },
+                    {
+                        "VarCharValue": "2138751"
+                    },
+                    {
+                        "VarCharValue": "Slovenian"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "CYP"
+                    },
+                    {
+                        "VarCharValue": "Cyprus"
+                    },
+                    {
+                        "VarCharValue": "Europe"
+                    },
+                    {
+                        "VarCharValue": "Southern Europe"
+                    },
+                    {
+                        "VarCharValue": "5.24"
+                    },
+                    {
+                        "VarCharValue": "65.88"
+                    },
+                    {
+                        "VarCharValue": "81.82"
+                    },
+                    {
+                        "VarCharValue": "0.933"
+                    },
+                    {
+                        "VarCharValue": "0.061"
+                    },
+                    {
+                        "VarCharValue": "60.5"
+                    },
+                    {
+                        "VarCharValue": "996600"
+                    },
+                    {
+                        "VarCharValue": "Greek, Turkish"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "POL"
+                    },
+                    {
+                        "VarCharValue": "Poland"
+                    },
+                    {
+                        "VarCharValue": "Europe"
+                    },
+                    {
+                        "VarCharValue": "Central Europe"
+                    },
+                    {
+                        "VarCharValue": "3.69"
+                    },
+                    {
+                        "VarCharValue": "57.99"
+                    },
+                    {
+                        "VarCharValue": "78.81"
+                    },
+                    {
+                        "VarCharValue": "0.915"
+                    },
+                    {
+                        "VarCharValue": "0.044"
+                    },
+                    {
+                        "VarCharValue": "3.74"
+                    },
+                    {
+                        "VarCharValue": "37212000"
+                    },
+                    {
+                        "VarCharValue": "Polish"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "ISR"
+                    },
+                    {
+                        "VarCharValue": "Israel"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "Western Asia"
+                    },
+                    {
+                        "VarCharValue": "3.57"
+                    },
+                    {
+                        "VarCharValue": "64.91"
+                    },
+                    {
+                        "VarCharValue": "82.73"
+                    },
+                    {
+                        "VarCharValue": "0.911"
+                    },
+                    {
+                        "VarCharValue": "0.005"
+                    },
+                    {
+                        "VarCharValue": "4.15"
+                    },
+                    {
+                        "VarCharValue": "10310300"
+                    },
+                    {
+                        "VarCharValue": "Arabic, Hebrew"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "LTU"
+                    },
+                    {
+                        "VarCharValue": "Lithuania"
+                    },
+                    {
+                        "VarCharValue": "Europe"
+                    },
+                    {
+                        "VarCharValue": "Northern Europe"
+                    },
+                    {
+                        "VarCharValue": "3.24"
+                    },
+                    {
+                        "VarCharValue": "61.74"
+                    },
+                    {
+                        "VarCharValue": "76.17"
+                    },
+                    {
+                        "VarCharValue": "0.893"
+                    },
+                    {
+                        "VarCharValue": "0.023"
+                    },
+                    {
+                        "VarCharValue": "4.21"
+                    },
+                    {
+                        "VarCharValue": "2890874"
+                    },
+                    {
+                        "VarCharValue": "Lithuanian"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "HRV"
+                    },
+                    {
+                        "VarCharValue": "Croatia"
+                    },
+                    {
+                        "VarCharValue": "Europe"
+                    },
+                    {
+                        "VarCharValue": "Southeast Europe"
+                    },
+                    {
+                        "VarCharValue": "3.43"
+                    },
+                    {
+                        "VarCharValue": "51.71"
+                    },
+                    {
+                        "VarCharValue": "78.75"
+                    },
+                    {
+                        "VarCharValue": "0.891"
+                    },
+                    {
+                        "VarCharValue": "0.043"
+                    },
+                    {
+                        "VarCharValue": "4.06"
+                    },
+                    {
+                        "VarCharValue": "3874993"
+                    },
+                    {
+                        "VarCharValue": "Croatian"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "MNE"
+                    },
+                    {
+                        "VarCharValue": "Montenegro"
+                    },
+                    {
+                        "VarCharValue": "Europe"
+                    },
+                    {
+                        "VarCharValue": "Southeast Europe"
+                    },
+                    {
+                        "VarCharValue": "3.37"
+                    },
+                    {
+                        "VarCharValue": "53.66"
+                    },
+                    {
+                        "VarCharValue": "77.25"
+                    },
+                    {
+                        "VarCharValue": "0.87"
+                    },
+                    {
+                        "VarCharValue": "0.042"
+                    },
+                    {
+                        "VarCharValue": "10.21"
+                    },
+                    {
+                        "VarCharValue": "622902"
+                    },
+                    {
+                        "VarCharValue": "Montenegrin"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "TUR"
+                    },
+                    {
+                        "VarCharValue": "Turkey"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "Western Asia"
+                    },
+                    {
+                        "VarCharValue": "4.92"
+                    },
+                    {
+                        "VarCharValue": "52.36"
+                    },
+                    {
+                        "VarCharValue": "77.42"
+                    },
+                    {
+                        "VarCharValue": "0.861"
+                    },
+                    {
+                        "VarCharValue": "0.047"
+                    },
+                    {
+                        "VarCharValue": "1.39"
+                    },
+                    {
+                        "VarCharValue": "86092168"
+                    },
+                    {
+                        "VarCharValue": "Turkish"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "GEO"
+                    },
+                    {
+                        "VarCharValue": "Georgia"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "Western Asia"
+                    },
+                    {
+                        "VarCharValue": "5.62"
+                    },
+                    {
+                        "VarCharValue": "64.14"
+                    },
+                    {
+                        "VarCharValue": "74.66"
+                    },
+                    {
+                        "VarCharValue": "0.85"
+                    },
+                    {
+                        "VarCharValue": "0.048"
+                    },
+                    {
+                        "VarCharValue": "8.0"
+                    },
+                    {
+                        "VarCharValue": "3657000"
+                    },
+                    {
+                        "VarCharValue": "Georgian"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "PAN"
+                    },
+                    {
+                        "VarCharValue": "Panama"
+                    },
+                    {
+                        "VarCharValue": "Americas"
+                    },
+                    {
+                        "VarCharValue": "Central America"
+                    },
+                    {
+                        "VarCharValue": "4.22"
+                    },
+                    {
+                        "VarCharValue": "66.08"
+                    },
+                    {
+                        "VarCharValue": "79.78"
+                    },
+                    {
+                        "VarCharValue": "0.84"
+                    },
+                    {
+                        "VarCharValue": "0.04"
+                    },
+                    {
+                        "VarCharValue": "4.6"
+                    },
+                    {
+                        "VarCharValue": "4064780"
+                    },
+                    {
+                        "VarCharValue": "Spanish"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "CRI"
+                    },
+                    {
+                        "VarCharValue": "Costa Rica"
+                    },
+                    {
+                        "VarCharValue": "Americas"
+                    },
+                    {
+                        "VarCharValue": "Central America"
+                    },
+                    {
+                        "VarCharValue": "3.6"
+                    },
+                    {
+                        "VarCharValue": "60.72"
+                    },
+                    {
+                        "VarCharValue": "81.0"
+                    },
+                    {
+                        "VarCharValue": "0.835"
+                    },
+                    {
+                        "VarCharValue": "0.036"
+                    },
+                    {
+                        "VarCharValue": "5.13"
+                    },
+                    {
+                        "VarCharValue": "5160700"
+                    },
+                    {
+                        "VarCharValue": "Spanish"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "CHN"
+                    },
+                    {
+                        "VarCharValue": "China"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "Eastern Asia"
+                    },
+                    {
+                        "VarCharValue": "5.79"
+                    },
+                    {
+                        "VarCharValue": "67.11"
+                    },
+                    {
+                        "VarCharValue": "78.02"
+                    },
+                    {
+                        "VarCharValue": "0.809"
+                    },
+                    {
+                        "VarCharValue": "0.068"
+                    },
+                    {
+                        "VarCharValue": "1.31"
+                    },
+                    {
+                        "VarCharValue": "1404890000"
+                    },
+                    {
+                        "VarCharValue": "Chinese"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "ARM"
+                    },
+                    {
+                        "VarCharValue": "Armenia"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "Western Asia"
+                    },
+                    {
+                        "VarCharValue": "4.91"
+                    },
+                    {
+                        "VarCharValue": "60.67"
+                    },
+                    {
+                        "VarCharValue": "75.85"
+                    },
+                    {
+                        "VarCharValue": "0.807"
+                    },
+                    {
+                        "VarCharValue": "0.04"
+                    },
+                    {
+                        "VarCharValue": "2.09"
+                    },
+                    {
+                        "VarCharValue": "3103900"
+                    },
+                    {
+                        "VarCharValue": "Armenian"
+                    },
+                    {
+                        "VarCharValue": "true"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "MDA"
+                    },
+                    {
+                        "VarCharValue": "Moldova"
+                    },
+                    {
+                        "VarCharValue": "Europe"
+                    },
+                    {
+                        "VarCharValue": "Eastern Europe"
+                    },
+                    {
+                        "VarCharValue": "1.86"
+                    },
+                    {
+                        "VarCharValue": "70.25"
+                    },
+                    {
+                        "VarCharValue": "71.33"
+                    },
+                    {
+                        "VarCharValue": "0.807"
+                    },
+                    {
+                        "VarCharValue": "0.048"
+                    },
+                    {
+                        "VarCharValue": "2.56"
+                    },
+                    {
+                        "VarCharValue": "2365600"
+                    },
+                    {
+                        "VarCharValue": "Romanian"
+                    },
+                    {
+                        "VarCharValue": "true"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "VCT"
+                    },
+                    {
+                        "VarCharValue": "Saint Vincent and the Grenadines"
+                    },
+                    {
+                        "VarCharValue": "Americas"
+                    },
+                    {
+                        "VarCharValue": "Caribbean"
+                    },
+                    {
+                        "VarCharValue": "2.27"
+                    },
+                    {
+                        "VarCharValue": "67.25"
+                    },
+                    {
+                        "VarCharValue": "71.38"
+                    },
+                    {
+                        "VarCharValue": "0.805"
+                    },
+                    {
+                        "VarCharValue": "0.048"
+                    },
+                    {
+                        "VarCharValue": "10.8"
+                    },
+                    {
+                        "VarCharValue": "109296"
+                    },
+                    {
+                        "VarCharValue": "English"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "COL"
+                    },
+                    {
+                        "VarCharValue": "Colombia"
+                    },
+                    {
+                        "VarCharValue": "Americas"
+                    },
+                    {
+                        "VarCharValue": "South America"
+                    },
+                    {
+                        "VarCharValue": "2.54"
+                    },
+                    {
+                        "VarCharValue": "64.72"
+                    },
+                    {
+                        "VarCharValue": "77.91"
+                    },
+                    {
+                        "VarCharValue": "0.797"
+                    },
+                    {
+                        "VarCharValue": "0.034"
+                    },
+                    {
+                        "VarCharValue": "3.95"
+                    },
+                    {
+                        "VarCharValue": "53399171"
+                    },
+                    {
+                        "VarCharValue": "Spanish"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "DOM"
+                    },
+                    {
+                        "VarCharValue": "Dominican Republic"
+                    },
+                    {
+                        "VarCharValue": "Americas"
+                    },
+                    {
+                        "VarCharValue": "Caribbean"
+                    },
+                    {
+                        "VarCharValue": "4.81"
+                    },
+                    {
+                        "VarCharValue": "63.15"
+                    },
+                    {
+                        "VarCharValue": "73.87"
+                    },
+                    {
+                        "VarCharValue": "0.787"
+                    },
+                    {
+                        "VarCharValue": "0.05"
+                    },
+                    {
+                        "VarCharValue": "3.52"
+                    },
+                    {
+                        "VarCharValue": "11532151"
+                    },
+                    {
+                        "VarCharValue": "Spanish"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "MDV"
+                    },
+                    {
+                        "VarCharValue": "Maldives"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "Southern Asia"
+                    },
+                    {
+                        "VarCharValue": "5.97"
+                    },
+                    {
+                        "VarCharValue": "60.54"
+                    },
+                    {
+                        "VarCharValue": "81.29"
+                    },
+                    {
+                        "VarCharValue": "0.777"
+                    },
+                    {
+                        "VarCharValue": "0.04"
+                    },
+                    {
+                        "VarCharValue": "11.35"
+                    },
+                    {
+                        "VarCharValue": "515132"
+                    },
+                    {
+                        "VarCharValue": "Divehi"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "GUY"
+                    },
+                    {
+                        "VarCharValue": "Guyana"
+                    },
+                    {
+                        "VarCharValue": "Americas"
+                    },
+                    {
+                        "VarCharValue": "South America"
+                    },
+                    {
+                        "VarCharValue": "22.25"
+                    },
+                    {
+                        "VarCharValue": "54.07"
+                    },
+                    {
+                        "VarCharValue": "70.32"
+                    },
+                    {
+                        "VarCharValue": "0.773"
+                    },
+                    {
+                        "VarCharValue": "0.104"
+                    },
+                    {
+                        "VarCharValue": "14.59"
+                    },
+                    {
+                        "VarCharValue": "956044"
+                    },
+                    {
+                        "VarCharValue": "English"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "MNG"
+                    },
+                    {
+                        "VarCharValue": "Mongolia"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "Eastern Asia"
+                    },
+                    {
+                        "VarCharValue": "3.75"
+                    },
+                    {
+                        "VarCharValue": "61.09"
+                    },
+                    {
+                        "VarCharValue": "71.99"
+                    },
+                    {
+                        "VarCharValue": "0.767"
+                    },
+                    {
+                        "VarCharValue": "0.04"
+                    },
+                    {
+                        "VarCharValue": "7.31"
+                    },
+                    {
+                        "VarCharValue": "3591120"
+                    },
+                    {
+                        "VarCharValue": "Mongolian"
+                    },
+                    {
+                        "VarCharValue": "true"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "VNM"
+                    },
+                    {
+                        "VarCharValue": "Vietnam"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "South-Eastern Asia"
+                    },
+                    {
+                        "VarCharValue": "6.14"
+                    },
+                    {
+                        "VarCharValue": "75.5"
+                    },
+                    {
+                        "VarCharValue": "74.74"
+                    },
+                    {
+                        "VarCharValue": "0.765"
+                    },
+                    {
+                        "VarCharValue": "0.059"
+                    },
+                    {
+                        "VarCharValue": "4.63"
+                    },
+                    {
+                        "VarCharValue": "102300000"
+                    },
+                    {
+                        "VarCharValue": "Vietnamese"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "PRY"
+                    },
+                    {
+                        "VarCharValue": "Paraguay"
+                    },
+                    {
+                        "VarCharValue": "Americas"
+                    },
+                    {
+                        "VarCharValue": "South America"
+                    },
+                    {
+                        "VarCharValue": "2.79"
+                    },
+                    {
+                        "VarCharValue": "70.68"
+                    },
+                    {
+                        "VarCharValue": "73.98"
+                    },
+                    {
+                        "VarCharValue": "0.764"
+                    },
+                    {
+                        "VarCharValue": "0.031"
+                    },
+                    {
+                        "VarCharValue": "1.79"
+                    },
+                    {
+                        "VarCharValue": "6109644"
+                    },
+                    {
+                        "VarCharValue": "Guarani, Spanish"
+                    },
+                    {
+                        "VarCharValue": "true"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "TKM"
+                    },
+                    {
+                        "VarCharValue": "Turkmenistan"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "Central Asia"
+                    },
+                    {
+                        "VarCharValue": "6.25"
+                    },
+                    {
+                        "VarCharValue": "42.53"
+                    },
+                    {
+                        "VarCharValue": "70.2"
+                    },
+                    {
+                        "VarCharValue": "0.759"
+                    },
+                    {
+                        "VarCharValue": "0.041"
+                    },
+                    {
+                        "VarCharValue": "4.56"
+                    },
+                    {
+                        "VarCharValue": "7057841"
+                    },
+                    {
+                        "VarCharValue": "Russian, Turkmen"
+                    },
+                    {
+                        "VarCharValue": "true"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "LCA"
+                    },
+                    {
+                        "VarCharValue": "Saint Lucia"
+                    },
+                    {
+                        "VarCharValue": "Americas"
+                    },
+                    {
+                        "VarCharValue": "Caribbean"
+                    },
+                    {
+                        "VarCharValue": "2.5"
+                    },
+                    {
+                        "VarCharValue": "67.19"
+                    },
+                    {
+                        "VarCharValue": "72.85"
+                    },
+                    {
+                        "VarCharValue": "0.752"
+                    },
+                    {
+                        "VarCharValue": "0.005"
+                    },
+                    {
+                        "VarCharValue": "5.56"
+                    },
+                    {
+                        "VarCharValue": "184100"
+                    },
+                    {
+                        "VarCharValue": "English"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "EGY"
+                    },
+                    {
+                        "VarCharValue": "Egypt"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Northern Africa"
+                    },
+                    {
+                        "VarCharValue": "4.34"
+                    },
+                    {
+                        "VarCharValue": "44.08"
+                    },
+                    {
+                        "VarCharValue": "71.81"
+                    },
+                    {
+                        "VarCharValue": "0.739"
+                    },
+                    {
+                        "VarCharValue": "0.053"
+                    },
+                    {
+                        "VarCharValue": "3.3"
+                    },
+                    {
+                        "VarCharValue": "108613296"
+                    },
+                    {
+                        "VarCharValue": "Arabic"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "BWA"
+                    },
+                    {
+                        "VarCharValue": "Botswana"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Southern Africa"
+                    },
+                    {
+                        "VarCharValue": "2.28"
+                    },
+                    {
+                        "VarCharValue": "64.08"
+                    },
+                    {
+                        "VarCharValue": "69.29"
+                    },
+                    {
+                        "VarCharValue": "0.734"
+                    },
+                    {
+                        "VarCharValue": "0.049"
+                    },
+                    {
+                        "VarCharValue": "1.64"
+                    },
+                    {
+                        "VarCharValue": "2515633"
+                    },
+                    {
+                        "VarCharValue": "English, Tswana"
+                    },
+                    {
+                        "VarCharValue": "true"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "TJK"
+                    },
+                    {
+                        "VarCharValue": "Tajikistan"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "Central Asia"
+                    },
+                    {
+                        "VarCharValue": "7.35"
+                    },
+                    {
+                        "VarCharValue": "38.19"
+                    },
+                    {
+                        "VarCharValue": "71.93"
+                    },
+                    {
+                        "VarCharValue": "0.731"
+                    },
+                    {
+                        "VarCharValue": "0.031"
+                    },
+                    {
+                        "VarCharValue": "2.39"
+                    },
+                    {
+                        "VarCharValue": "10721000"
+                    },
+                    {
+                        "VarCharValue": "Russian, Tajik"
+                    },
+                    {
+                        "VarCharValue": "true"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "WSM"
+                    },
+                    {
+                        "VarCharValue": "Samoa"
+                    },
+                    {
+                        "VarCharValue": "Oceania"
+                    },
+                    {
+                        "VarCharValue": "Polynesia"
+                    },
+                    {
+                        "VarCharValue": "3.12"
+                    },
+                    {
+                        "VarCharValue": "48.96"
+                    },
+                    {
+                        "VarCharValue": "71.83"
+                    },
+                    {
+                        "VarCharValue": "0.727"
+                    },
+                    {
+                        "VarCharValue": "0.031"
+                    },
+                    {
+                        "VarCharValue": "0.89"
+                    },
+                    {
+                        "VarCharValue": "205557"
+                    },
+                    {
+                        "VarCharValue": "English, Samoan"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "PHL"
+                    },
+                    {
+                        "VarCharValue": "Philippines"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "South-Eastern Asia"
+                    },
+                    {
+                        "VarCharValue": "4.79"
+                    },
+                    {
+                        "VarCharValue": "59.6"
+                    },
+                    {
+                        "VarCharValue": "69.95"
+                    },
+                    {
+                        "VarCharValue": "0.721"
+                    },
+                    {
+                        "VarCharValue": "0.04"
+                    },
+                    {
+                        "VarCharValue": "2.41"
+                    },
+                    {
+                        "VarCharValue": "114849400"
+                    },
+                    {
+                        "VarCharValue": "English, Filipino"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "IND"
+                    },
+                    {
+                        "VarCharValue": "India"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "Southern Asia"
+                    },
+                    {
+                        "VarCharValue": "5.92"
+                    },
+                    {
+                        "VarCharValue": "53.13"
+                    },
+                    {
+                        "VarCharValue": "72.24"
+                    },
+                    {
+                        "VarCharValue": "0.699"
+                    },
+                    {
+                        "VarCharValue": "0.074"
+                    },
+                    {
+                        "VarCharValue": "1.58"
+                    },
+                    {
+                        "VarCharValue": "1429404000"
+                    },
+                    {
+                        "VarCharValue": "English, Hindi, Tamil"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "SWZ"
+                    },
+                    {
+                        "VarCharValue": "Eswatini"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Southern Africa"
+                    },
+                    {
+                        "VarCharValue": "2.29"
+                    },
+                    {
+                        "VarCharValue": "50.6"
+                    },
+                    {
+                        "VarCharValue": "64.26"
+                    },
+                    {
+                        "VarCharValue": "0.684"
+                    },
+                    {
+                        "VarCharValue": "0.091"
+                    },
+                    {
+                        "VarCharValue": "1.06"
+                    },
+                    {
+                        "VarCharValue": "1235549"
+                    },
+                    {
+                        "VarCharValue": "English, Swazi"
+                    },
+                    {
+                        "VarCharValue": "true"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "BGD"
+                    },
+                    {
+                        "VarCharValue": "Bangladesh"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "Southern Asia"
+                    },
+                    {
+                        "VarCharValue": "6.29"
+                    },
+                    {
+                        "VarCharValue": "59.18"
+                    },
+                    {
+                        "VarCharValue": "74.93"
+                    },
+                    {
+                        "VarCharValue": "0.678"
+                    },
+                    {
+                        "VarCharValue": "0.083"
+                    },
+                    {
+                        "VarCharValue": "0.6"
+                    },
+                    {
+                        "VarCharValue": "169828911"
+                    },
+                    {
+                        "VarCharValue": "Bengali"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "KHM"
+                    },
+                    {
+                        "VarCharValue": "Cambodia"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "South-Eastern Asia"
+                    },
+                    {
+                        "VarCharValue": "5.56"
+                    },
+                    {
+                        "VarCharValue": "81.59"
+                    },
+                    {
+                        "VarCharValue": "70.82"
+                    },
+                    {
+                        "VarCharValue": "0.627"
+                    },
+                    {
+                        "VarCharValue": "0.065"
+                    },
+                    {
+                        "VarCharValue": "9.37"
+                    },
+                    {
+                        "VarCharValue": "17816143"
+                    },
+                    {
+                        "VarCharValue": "Khmer"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "CMR"
+                    },
+                    {
+                        "VarCharValue": "Cameroon"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Middle Africa"
+                    },
+                    {
+                        "VarCharValue": "3.54"
+                    },
+                    {
+                        "VarCharValue": "67.44"
+                    },
+                    {
+                        "VarCharValue": "63.97"
+                    },
+                    {
+                        "VarCharValue": "0.593"
+                    },
+                    {
+                        "VarCharValue": "0.031"
+                    },
+                    {
+                        "VarCharValue": "2.01"
+                    },
+                    {
+                        "VarCharValue": "29442327"
+                    },
+                    {
+                        "VarCharValue": "English, French"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "RWA"
+                    },
+                    {
+                        "VarCharValue": "Rwanda"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Eastern Africa"
+                    },
+                    {
+                        "VarCharValue": "6.78"
+                    },
+                    {
+                        "VarCharValue": "60.87"
+                    },
+                    {
+                        "VarCharValue": "68.02"
+                    },
+                    {
+                        "VarCharValue": "0.59"
+                    },
+                    {
+                        "VarCharValue": "0.065"
+                    },
+                    {
+                        "VarCharValue": "2.71"
+                    },
+                    {
+                        "VarCharValue": "14418145"
+                    },
+                    {
+                        "VarCharValue": "English, French, Kinyarwanda"
+                    },
+                    {
+                        "VarCharValue": "true"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "CIV"
+                    },
+                    {
+                        "VarCharValue": "Ivory Coast"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Western Africa"
+                    },
+                    {
+                        "VarCharValue": "6.01"
+                    },
+                    {
+                        "VarCharValue": "66.25"
+                    },
+                    {
+                        "VarCharValue": "62.11"
+                    },
+                    {
+                        "VarCharValue": "0.587"
+                    },
+                    {
+                        "VarCharValue": "0.081"
+                    },
+                    {
+                        "VarCharValue": "1.86"
+                    },
+                    {
+                        "VarCharValue": "33293101"
+                    },
+                    {
+                        "VarCharValue": "French"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "PNG"
+                    },
+                    {
+                        "VarCharValue": "Papua New Guinea"
+                    },
+                    {
+                        "VarCharValue": "Oceania"
+                    },
+                    {
+                        "VarCharValue": "Melanesia"
+                    },
+                    {
+                        "VarCharValue": "2.95"
+                    },
+                    {
+                        "VarCharValue": "51.09"
+                    },
+                    {
+                        "VarCharValue": "66.26"
+                    },
+                    {
+                        "VarCharValue": "0.587"
+                    },
+                    {
+                        "VarCharValue": "0.052"
+                    },
+                    {
+                        "VarCharValue": "0.54"
+                    },
+                    {
+                        "VarCharValue": "11781559"
+                    },
+                    {
+                        "VarCharValue": "English, Hiri Motu, Tok Pisin"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "TZA"
+                    },
+                    {
+                        "VarCharValue": "Tanzania"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Eastern Africa"
+                    },
+                    {
+                        "VarCharValue": "5.25"
+                    },
+                    {
+                        "VarCharValue": "83.72"
+                    },
+                    {
+                        "VarCharValue": "67.21"
+                    },
+                    {
+                        "VarCharValue": "0.568"
+                    },
+                    {
+                        "VarCharValue": "0.049"
+                    },
+                    {
+                        "VarCharValue": "1.96"
+                    },
+                    {
+                        "VarCharValue": "70038850"
+                    },
+                    {
+                        "VarCharValue": "English, Swahili"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "COD"
+                    },
+                    {
+                        "VarCharValue": "DRC"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Middle Africa"
+                    },
+                    {
+                        "VarCharValue": "4.88"
+                    },
+                    {
+                        "VarCharValue": "64.41"
+                    },
+                    {
+                        "VarCharValue": "62.07"
+                    },
+                    {
+                        "VarCharValue": "0.531"
+                    },
+                    {
+                        "VarCharValue": "0.065"
+                    },
+                    {
+                        "VarCharValue": "2.93"
+                    },
+                    {
+                        "VarCharValue": "116452000"
+                    },
+                    {
+                        "VarCharValue": "French, Kongo, Lingala, Luba-Lulua, Swahili"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "ETH"
+                    },
+                    {
+                        "VarCharValue": "Ethiopia"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Eastern Africa"
+                    },
+                    {
+                        "VarCharValue": "7.58"
+                    },
+                    {
+                        "VarCharValue": "71.69"
+                    },
+                    {
+                        "VarCharValue": "67.6"
+                    },
+                    {
+                        "VarCharValue": "0.529"
+                    },
+                    {
+                        "VarCharValue": "0.086"
+                    },
+                    {
+                        "VarCharValue": "3.67"
+                    },
+                    {
+                        "VarCharValue": "111652998"
+                    },
+                    {
+                        "VarCharValue": "Amharic"
+                    },
+                    {
+                        "VarCharValue": "true"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "DJI"
+                    },
+                    {
+                        "VarCharValue": "Djibouti"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Eastern Africa"
+                    },
+                    {
+                        "VarCharValue": "5.48"
+                    },
+                    {
+                        "VarCharValue": "32.0"
+                    },
+                    {
+                        "VarCharValue": "66.2"
+                    },
+                    {
+                        "VarCharValue": "0.518"
+                    },
+                    {
+                        "VarCharValue": "0.06"
+                    },
+                    {
+                        "VarCharValue": "4.99"
+                    },
+                    {
+                        "VarCharValue": "1066809"
+                    },
+                    {
+                        "VarCharValue": "Arabic, French"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "BEN"
+                    },
+                    {
+                        "VarCharValue": "Benin"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Western Africa"
+                    },
+                    {
+                        "VarCharValue": "5.54"
+                    },
+                    {
+                        "VarCharValue": "75.12"
+                    },
+                    {
+                        "VarCharValue": "60.96"
+                    },
+                    {
+                        "VarCharValue": "0.513"
+                    },
+                    {
+                        "VarCharValue": "0.012"
+                    },
+                    {
+                        "VarCharValue": "1.62"
+                    },
+                    {
+                        "VarCharValue": "13551992"
+                    },
+                    {
+                        "VarCharValue": "French"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "GIN"
+                    },
+                    {
+                        "VarCharValue": "Guinea"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Western Africa"
+                    },
+                    {
+                        "VarCharValue": "6.21"
+                    },
+                    {
+                        "VarCharValue": "53.48"
+                    },
+                    {
+                        "VarCharValue": "60.9"
+                    },
+                    {
+                        "VarCharValue": "0.51"
+                    },
+                    {
+                        "VarCharValue": "0.061"
+                    },
+                    {
+                        "VarCharValue": "4.55"
+                    },
+                    {
+                        "VarCharValue": "17521167"
+                    },
+                    {
+                        "VarCharValue": "French"
+                    },
+                    {
+                        "VarCharValue": "false"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "NER"
+                    },
+                    {
+                        "VarCharValue": "Niger"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Western Africa"
+                    },
+                    {
+                        "VarCharValue": "5.59"
+                    },
+                    {
+                        "VarCharValue": "75.38"
+                    },
+                    {
+                        "VarCharValue": "61.43"
+                    },
+                    {
+                        "VarCharValue": "0.464"
+                    },
+                    {
+                        "VarCharValue": "0.086"
+                    },
+                    {
+                        "VarCharValue": "4.15"
+                    },
+                    {
+                        "VarCharValue": "27522750"
+                    },
+                    {
+                        "VarCharValue": "French"
+                    },
+                    {
+                        "VarCharValue": "true"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "CAF"
+                    },
+                    {
+                        "VarCharValue": "Central African Republic"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Middle Africa"
+                    },
+                    {
+                        "VarCharValue": "2.5"
+                    },
+                    {
+                        "VarCharValue": "73.27"
+                    },
+                    {
+                        "VarCharValue": "57.67"
+                    },
+                    {
+                        "VarCharValue": "0.43"
+                    },
+                    {
+                        "VarCharValue": "0.116"
+                    },
+                    {
+                        "VarCharValue": "0.41"
+                    },
+                    {
+                        "VarCharValue": "5513282"
+                    },
+                    {
+                        "VarCharValue": "French, Sango"
+                    },
+                    {
+                        "VarCharValue": "true"
+                    }
+                ]
+            }
+        ],
+        "ResultSetMetadata": {
+            "ColumnInfo": [
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "country_code",
+                    "Label": "country_code",
+                    "Type": "varchar",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "country_name",
+                    "Label": "country_name",
+                    "Type": "varchar",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "region",
+                    "Label": "region",
+                    "Type": "varchar",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "subregion",
+                    "Label": "subregion",
+                    "Type": "varchar",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "gdp_growth",
+                    "Label": "gdp_growth",
+                    "Type": "double",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "labor_participation",
+                    "Label": "labor_participation",
+                    "Type": "double",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "life_expectancy",
+                    "Label": "life_expectancy",
+                    "Type": "double",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "hdi_2024",
+                    "Label": "hdi_2024",
+                    "Type": "double",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "hdi_improvement",
+                    "Label": "hdi_improvement",
+                    "Type": "double",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "avg_fdi",
+                    "Label": "avg_fdi",
+                    "Type": "double",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "population",
+                    "Label": "population",
+                    "Type": "bigint",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "languages",
+                    "Label": "languages",
+                    "Type": "varchar",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "landlocked",
+                    "Label": "landlocked",
+                    "Type": "boolean",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                }
+            ]
+        }
+    },
+    "UpdateCount": null
+}

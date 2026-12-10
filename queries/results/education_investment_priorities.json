@@ -1,0 +1,920 @@
+{
+    "ResultSet": {
+        "Rows": [
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "country_code"
+                    },
+                    {
+                        "VarCharValue": "country_name"
+                    },
+                    {
+                        "VarCharValue": "region"
+                    },
+                    {
+                        "VarCharValue": "subregion"
+                    },
+                    {
+                        "VarCharValue": "years_available"
+                    },
+                    {
+                        "VarCharValue": "avg_education_index"
+                    },
+                    {
+                        "VarCharValue": "avg_education_shortfall"
+                    },
+                    {
+                        "VarCharValue": "avg_gdp_per_capita"
+                    },
+                    {
+                        "VarCharValue": "avg_education_spending_pct"
+                    },
+                    {
+                        "VarCharValue": "avg_spending_per_capita"
+                    },
+                    {
+                        "VarCharValue": "population"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "MLI"
+                    },
+                    {
+                        "VarCharValue": "Mali"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Western Africa"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.25"
+                    },
+                    {
+                        "VarCharValue": "0.75"
+                    },
+                    {
+                        "VarCharValue": "985.15"
+                    },
+                    {
+                        "VarCharValue": "3.41"
+                    },
+                    {
+                        "VarCharValue": "33.57"
+                    },
+                    {
+                        "VarCharValue": "23929000"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "NER"
+                    },
+                    {
+                        "VarCharValue": "Niger"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Western Africa"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.293"
+                    },
+                    {
+                        "VarCharValue": "0.707"
+                    },
+                    {
+                        "VarCharValue": "583.37"
+                    },
+                    {
+                        "VarCharValue": "3.67"
+                    },
+                    {
+                        "VarCharValue": "21.42"
+                    },
+                    {
+                        "VarCharValue": "27522750"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "TCD"
+                    },
+                    {
+                        "VarCharValue": "Chad"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Middle Africa"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.294"
+                    },
+                    {
+                        "VarCharValue": "0.706"
+                    },
+                    {
+                        "VarCharValue": "924.27"
+                    },
+                    {
+                        "VarCharValue": "2.4"
+                    },
+                    {
+                        "VarCharValue": "22.12"
+                    },
+                    {
+                        "VarCharValue": "20031602"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "BFA"
+                    },
+                    {
+                        "VarCharValue": "Burkina Faso"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Western Africa"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.317"
+                    },
+                    {
+                        "VarCharValue": "0.683"
+                    },
+                    {
+                        "VarCharValue": "818.08"
+                    },
+                    {
+                        "VarCharValue": "5.34"
+                    },
+                    {
+                        "VarCharValue": "43.64"
+                    },
+                    {
+                        "VarCharValue": "22489126"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "CAF"
+                    },
+                    {
+                        "VarCharValue": "Central African Republic"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Middle Africa"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.348"
+                    },
+                    {
+                        "VarCharValue": "0.652"
+                    },
+                    {
+                        "VarCharValue": "465.39"
+                    },
+                    {
+                        "VarCharValue": "1.89"
+                    },
+                    {
+                        "VarCharValue": "8.82"
+                    },
+                    {
+                        "VarCharValue": "5513282"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "SEN"
+                    },
+                    {
+                        "VarCharValue": "Senegal"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Western Africa"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.348"
+                    },
+                    {
+                        "VarCharValue": "0.652"
+                    },
+                    {
+                        "VarCharValue": "1503.39"
+                    },
+                    {
+                        "VarCharValue": "5.48"
+                    },
+                    {
+                        "VarCharValue": "82.55"
+                    },
+                    {
+                        "VarCharValue": "19575061"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "GIN"
+                    },
+                    {
+                        "VarCharValue": "Guinea"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Western Africa"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.359"
+                    },
+                    {
+                        "VarCharValue": "0.641"
+                    },
+                    {
+                        "VarCharValue": "1135.97"
+                    },
+                    {
+                        "VarCharValue": "2.15"
+                    },
+                    {
+                        "VarCharValue": "24.21"
+                    },
+                    {
+                        "VarCharValue": "17521167"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "ETH"
+                    },
+                    {
+                        "VarCharValue": "Ethiopia"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Eastern Africa"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.359"
+                    },
+                    {
+                        "VarCharValue": "0.641"
+                    },
+                    {
+                        "VarCharValue": "847.62"
+                    },
+                    {
+                        "VarCharValue": "4.32"
+                    },
+                    {
+                        "VarCharValue": "36.22"
+                    },
+                    {
+                        "VarCharValue": "111652998"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "PAK"
+                    },
+                    {
+                        "VarCharValue": "Pakistan"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "Southern Asia"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.37"
+                    },
+                    {
+                        "VarCharValue": "0.63"
+                    },
+                    {
+                        "VarCharValue": "1446.36"
+                    },
+                    {
+                        "VarCharValue": "2.05"
+                    },
+                    {
+                        "VarCharValue": "29.72"
+                    },
+                    {
+                        "VarCharValue": "241499431"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "BDI"
+                    },
+                    {
+                        "VarCharValue": "Burundi"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Eastern Africa"
+                    },
+                    {
+                        "VarCharValue": "4"
+                    },
+                    {
+                        "VarCharValue": "0.373"
+                    },
+                    {
+                        "VarCharValue": "0.627"
+                    },
+                    {
+                        "VarCharValue": "249.21"
+                    },
+                    {
+                        "VarCharValue": "5.15"
+                    },
+                    {
+                        "VarCharValue": "12.83"
+                    },
+                    {
+                        "VarCharValue": "12332788"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "SLE"
+                    },
+                    {
+                        "VarCharValue": "Sierra Leone"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Western Africa"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.377"
+                    },
+                    {
+                        "VarCharValue": "0.623"
+                    },
+                    {
+                        "VarCharValue": "856.13"
+                    },
+                    {
+                        "VarCharValue": "4.99"
+                    },
+                    {
+                        "VarCharValue": "42.8"
+                    },
+                    {
+                        "VarCharValue": "8460512"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "BEN"
+                    },
+                    {
+                        "VarCharValue": "Benin"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Western Africa"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.385"
+                    },
+                    {
+                        "VarCharValue": "0.615"
+                    },
+                    {
+                        "VarCharValue": "1213.57"
+                    },
+                    {
+                        "VarCharValue": "2.95"
+                    },
+                    {
+                        "VarCharValue": "35.9"
+                    },
+                    {
+                        "VarCharValue": "13551992"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "GMB"
+                    },
+                    {
+                        "VarCharValue": "Gambia"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Western Africa"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.394"
+                    },
+                    {
+                        "VarCharValue": "0.606"
+                    },
+                    {
+                        "VarCharValue": "754.58"
+                    },
+                    {
+                        "VarCharValue": "2.8"
+                    },
+                    {
+                        "VarCharValue": "21.2"
+                    },
+                    {
+                        "VarCharValue": "2422712"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "MRT"
+                    },
+                    {
+                        "VarCharValue": "Mauritania"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Western Africa"
+                    },
+                    {
+                        "VarCharValue": "4"
+                    },
+                    {
+                        "VarCharValue": "0.402"
+                    },
+                    {
+                        "VarCharValue": "0.598"
+                    },
+                    {
+                        "VarCharValue": "1867.89"
+                    },
+                    {
+                        "VarCharValue": "1.73"
+                    },
+                    {
+                        "VarCharValue": "32.17"
+                    },
+                    {
+                        "VarCharValue": "4927532"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "MDG"
+                    },
+                    {
+                        "VarCharValue": "Madagascar"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Eastern Africa"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.41"
+                    },
+                    {
+                        "VarCharValue": "0.59"
+                    },
+                    {
+                        "VarCharValue": "487.72"
+                    },
+                    {
+                        "VarCharValue": "3.08"
+                    },
+                    {
+                        "VarCharValue": "14.98"
+                    },
+                    {
+                        "VarCharValue": "32658977"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "MOZ"
+                    },
+                    {
+                        "VarCharValue": "Mozambique"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Eastern Africa"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.431"
+                    },
+                    {
+                        "VarCharValue": "0.569"
+                    },
+                    {
+                        "VarCharValue": "517.44"
+                    },
+                    {
+                        "VarCharValue": "5.98"
+                    },
+                    {
+                        "VarCharValue": "30.89"
+                    },
+                    {
+                        "VarCharValue": "34958973"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "CIV"
+                    },
+                    {
+                        "VarCharValue": "Ivory Coast"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Western Africa"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.433"
+                    },
+                    {
+                        "VarCharValue": "0.567"
+                    },
+                    {
+                        "VarCharValue": "2248.34"
+                    },
+                    {
+                        "VarCharValue": "3.44"
+                    },
+                    {
+                        "VarCharValue": "77.37"
+                    },
+                    {
+                        "VarCharValue": "33293101"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "TZA"
+                    },
+                    {
+                        "VarCharValue": "Tanzania"
+                    },
+                    {
+                        "VarCharValue": "Africa"
+                    },
+                    {
+                        "VarCharValue": "Eastern Africa"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.442"
+                    },
+                    {
+                        "VarCharValue": "0.558"
+                    },
+                    {
+                        "VarCharValue": "1114.24"
+                    },
+                    {
+                        "VarCharValue": "3.38"
+                    },
+                    {
+                        "VarCharValue": "37.49"
+                    },
+                    {
+                        "VarCharValue": "70038850"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "KHM"
+                    },
+                    {
+                        "VarCharValue": "Cambodia"
+                    },
+                    {
+                        "VarCharValue": "Asia"
+                    },
+                    {
+                        "VarCharValue": "South-Eastern Asia"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.468"
+                    },
+                    {
+                        "VarCharValue": "0.532"
+                    },
+                    {
+                        "VarCharValue": "2167.34"
+                    },
+                    {
+                        "VarCharValue": "1.98"
+                    },
+                    {
+                        "VarCharValue": "43.0"
+                    },
+                    {
+                        "VarCharValue": "17816143"
+                    }
+                ]
+            },
+            {
+                "Data": [
+                    {
+                        "VarCharValue": "PNG"
+                    },
+                    {
+                        "VarCharValue": "Papua New Guinea"
+                    },
+                    {
+                        "VarCharValue": "Oceania"
+                    },
+                    {
+                        "VarCharValue": "Melanesia"
+                    },
+                    {
+                        "VarCharValue": "5"
+                    },
+                    {
+                        "VarCharValue": "0.473"
+                    },
+                    {
+                        "VarCharValue": "0.527"
+                    },
+                    {
+                        "VarCharValue": "2656.4"
+                    },
+                    {
+                        "VarCharValue": "0.98"
+                    },
+                    {
+                        "VarCharValue": "25.63"
+                    },
+                    {
+                        "VarCharValue": "11781559"
+                    }
+                ]
+            }
+        ],
+        "ResultSetMetadata": {
+            "ColumnInfo": [
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "country_code",
+                    "Label": "country_code",
+                    "Type": "varchar",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "country_name",
+                    "Label": "country_name",
+                    "Type": "varchar",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "region",
+                    "Label": "region",
+                    "Type": "varchar",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "subregion",
+                    "Label": "subregion",
+                    "Type": "varchar",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "years_available",
+                    "Label": "years_available",
+                    "Type": "bigint",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "avg_education_index",
+                    "Label": "avg_education_index",
+                    "Type": "double",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "avg_education_shortfall",
+                    "Label": "avg_education_shortfall",
+                    "Type": "double",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "avg_gdp_per_capita",
+                    "Label": "avg_gdp_per_capita",
+                    "Type": "double",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "avg_education_spending_pct",
+                    "Label": "avg_education_spending_pct",
+                    "Type": "double",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "avg_spending_per_capita",
+                    "Label": "avg_spending_per_capita",
+                    "Type": "double",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                },
+                {
+                    "CatalogName": "AwsDataCatalog",
+                    "SchemaName": "",
+                    "TableName": "",
+                    "Name": "population",
+                    "Label": "population",
+                    "Type": "bigint",
+                    "Precision": 0,
+                    "Scale": 0,
+                    "Nullable": "UNKNOWN",
+                    "CaseSensitive": false
+                }
+            ]
+        }
+    },
+    "UpdateCount": null
+}
