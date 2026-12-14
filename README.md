@@ -145,7 +145,9 @@ indicators.
 |---|---|
 | Step 2 | [Source Systems](docs/source_systems.md) |
 | Step 3 | [Bronze Layer](docs/bronze_layer.md) |
+| Step 4 | [Cleaning Layer](docs/step4_cleaning.md) |
 | Step 5 | [Gold Layer](docs/gold_layer.md) |
+| Step 6 | [Validation] (docs/step6_validation.md) |
 | Step 7 | [Athena Queries](docs/athena_queries.md) |
 
 ## Limitations
