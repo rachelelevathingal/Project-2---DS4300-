@@ -11,6 +11,7 @@ if ! docker exec spark-iceberg aws s3api head-bucket \
 then
     docker exec spark-iceberg aws s3 mb s3://athena-results
 fi
+docker exec spark-iceberg aws s3 mb s3://named-queries 2>/dev/null || true
 
 # Register all three saved queries
 for name in \

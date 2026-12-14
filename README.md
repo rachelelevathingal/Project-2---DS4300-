@@ -1,4 +1,3 @@
-
 # DS4300 Project 2: Developmental Economics
 
 ## Project Overview
@@ -48,25 +47,24 @@ investment and international business expansion decisions.
 
 - WDI: https://databank.worldbank.org/source/world-development-indicators
 - HDI: https://hdr.undp.org/data-center
-- REST Countries: REST Countries API
+- REST Countries: [Website](https://restcountries.com/) and [API Documentation](https://restcountries.com/docs/countries)
 
 Shared data folder: [GOOGLE DRIVE](https://drive.google.com/drive/folders/1mlsyCVddXFuqvsOaAN6g1rrFV84TwbE0?usp=drive_link)
 
-### REST Countries API 
-- [REST Countries Website] (https://restcountries.com/)
-- [API Documentation] (https://restcountries.com/docs/countries)
+### Data Files
 
-An API key is required to retrieve the country data. Users must obtain their own API key and configure it locally. 
-API credentials are not included in the repository. 
+No API key is needed to run the pipeline.
 
+| File | Size | How to get it | Path |
+|---|---|---|---|
+| HDR26 composite indices CSV | ~2 MB | Committed to the repository | data/hdi/HDR26_Composite_indices_complete_time_series.csv |
+| REST Countries pages 1–3 | ~2 MB | Committed to the repository (API snapshot; re-downloading requires an API key) | data/countries/countries_page1.json, countries_page2.json, countries_page3.json |
+| WDICSV.csv | ~250 MB | Downloaded automatically on the first run (too large for GitHub) | data/wdi/WDI_CSV/WDICSV.csv |
 
-### Data File Locations
+If the automatic WDI download fails, download `WDICSV.csv` from the shared data folder
+and place it at `data/wdi/WDI_CSV/WDICSV.csv`.
 
-
-- data/wdi/WDI_CSV/WDICSV.csv
-- data/hdi/HDR26_Composite_indices_complete_time_series.csv
-- data/countries/
-
+The World Bank updates WDI periodically, so WDI counts may differ slightly from those reported here.
 
 ## Pipeline Architecture
 
@@ -80,21 +78,38 @@ Source Systems (PostgreSQL and MongoDB)
 
 ### Prerequisites
 
-- Docker Desktop
-- Docker Compose
-- Python
-- Required source datasets
-- Required API credentials and environment variables
+- Docker Desktop with at least 6–8 GB of memory (Settings → Resources)
 
-### Start the Docker Environment
+No API keys, environment variables, or local Python packages are required.
+
+### Run the Pipeline
 
 From the project directory, run:
 
-    docker compose up -d
+    docker compose up -d --build
+
+`docker compose up` runs the entire pipeline (Steps 2–6) automatically:
+it loads PostgreSQL and MongoDB, extracts to S3, builds the Silver and Gold
+Iceberg tables, and validates them.
+
+Watch progress:
+
+    docker compose logs -f pipeline
+
+The first build takes about 5 minutes and the pipeline about 20 minutes.
+The run ends with `===== PIPELINE COMPLETE =====`.
 
 Verify the containers:
 
-    docker compose ps
+    docker compose ps -a
+
+The `ds4300-pipeline` container should show `Exited (0)`.
+
+### Trace Records (Step 6)
+
+After the pipeline finishes, trace three records from the source systems to the Gold tables:
+
+    docker compose run --rm pipeline spark-submit /home/iceberg/project/validation/trace_records.py
 
 ### Register Athena Queries
 
@@ -145,8 +160,13 @@ indicators.
 |---|---|
 | Step 2 | [Source Systems](docs/source_systems.md) |
 | Step 3 | [Bronze Layer](docs/bronze_layer.md) |
+| Step 4 | [Data Cleaning](docs/step4_cleaning.md) |
 | Step 5 | [Gold Layer](docs/gold_layer.md) |
+| Step 6 | [Validation](docs/step6_validation.md) |
 | Step 7 | [Athena Queries](docs/athena_queries.md) |
+
+Supporting evidence: [pipeline run log](docs/pipeline_run_log.txt),
+[record trace output](docs/trace_output.txt), [Athena results](docs/athena_results.txt).
 
 ## Limitations
 
