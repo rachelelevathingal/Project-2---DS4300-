@@ -1,0 +1,1435 @@
+ds4300-pipeline  | ===== Step 2: load source systems (Postgres + MongoDB) =====
+ds4300-pipeline  | Original HDI rows: 206
+ds4300-pipeline  | PostgreSQL HDI rows: 206
+ds4300-pipeline  | HDI loading complete!
+ds4300-pipeline  | Loaded rows: 10000
+ds4300-pipeline  | Loaded rows: 20000
+ds4300-pipeline  | Loaded rows: 30000
+ds4300-pipeline  | Loaded rows: 40000
+ds4300-pipeline  | Loaded rows: 50000
+ds4300-pipeline  | Loaded rows: 60000
+ds4300-pipeline  | Loaded rows: 70000
+ds4300-pipeline  | Loaded rows: 80000
+ds4300-pipeline  | Loaded rows: 90000
+ds4300-pipeline  | Loaded rows: 100000
+ds4300-pipeline  | Loaded rows: 110000
+ds4300-pipeline  | Loaded rows: 120000
+ds4300-pipeline  | Loaded rows: 130000
+ds4300-pipeline  | Loaded rows: 140000
+ds4300-pipeline  | Loaded rows: 150000
+ds4300-pipeline  | Loaded rows: 160000
+ds4300-pipeline  | Loaded rows: 170000
+ds4300-pipeline  | Loaded rows: 180000
+ds4300-pipeline  | Loaded rows: 190000
+ds4300-pipeline  | Loaded rows: 200000
+ds4300-pipeline  | Loaded rows: 210000
+ds4300-pipeline  | Loaded rows: 220000
+ds4300-pipeline  | Loaded rows: 230000
+ds4300-pipeline  | Loaded rows: 240000
+ds4300-pipeline  | Loaded rows: 250000
+ds4300-pipeline  | Loaded rows: 260000
+ds4300-pipeline  | Loaded rows: 270000
+ds4300-pipeline  | Loaded rows: 280000
+ds4300-pipeline  | Loaded rows: 290000
+ds4300-pipeline  | Loaded rows: 300000
+ds4300-pipeline  | Loaded rows: 310000
+ds4300-pipeline  | Loaded rows: 320000
+ds4300-pipeline  | Loaded rows: 330000
+ds4300-pipeline  | Loaded rows: 340000
+ds4300-pipeline  | Loaded rows: 350000
+ds4300-pipeline  | Loaded rows: 360000
+ds4300-pipeline  | Loaded rows: 370000
+ds4300-pipeline  | Loaded rows: 380000
+ds4300-pipeline  | Loaded rows: 390000
+ds4300-pipeline  | Original WDI rows: 398468
+ds4300-pipeline  | PostgreSQL WDI rows: 398468
+ds4300-pipeline  | WDI loading complete!
+ds4300-pipeline  | countries_page1.json: 100 records
+ds4300-pipeline  | countries_page2.json: 100 records
+ds4300-pipeline  | countries_page3.json: 54 records
+ds4300-pipeline  | Original country records: 254
+ds4300-pipeline  | MongoDB country documents: 254
+ds4300-pipeline  | REST Countries loading complete!
+ds4300-pipeline  | ===== Step 3: extract to bronze (raw/ in S3) =====
+ds4300-pipeline  | 
+ds4300-pipeline  | Running extract/setup_s3.py...
+ds4300-pipeline  | Bucket created: development-lakehouse
+ds4300-pipeline  | 
+ds4300-pipeline  | Available S3 buckets:
+ds4300-pipeline  | development-lakehouse
+ds4300-pipeline  | 
+ds4300-pipeline  | Running extract/extract_hdi.py...
+ds4300-pipeline  | Extracted HDI rows: 206
+ds4300-pipeline  | HDI uploaded successfully
+ds4300-pipeline  | Manifest uploaded successfully
+ds4300-pipeline  | S3 location: s3://development-lakehouse/raw/hdi/2026-12-14/
+ds4300-pipeline  | 
+ds4300-pipeline  | Running extract/extract_wdi.py...
+ds4300-pipeline  | Extracted rows: 5000
+ds4300-pipeline  | Extracted rows: 10000
+ds4300-pipeline  | Extracted rows: 15000
+ds4300-pipeline  | Extracted rows: 20000
+ds4300-pipeline  | Extracted rows: 25000
+ds4300-pipeline  | Extracted rows: 30000
+ds4300-pipeline  | Extracted rows: 35000
+ds4300-pipeline  | Extracted rows: 40000
+ds4300-pipeline  | Extracted rows: 45000
+ds4300-pipeline  | Extracted rows: 50000
+ds4300-pipeline  | Extracted rows: 55000
+ds4300-pipeline  | Extracted rows: 60000
+ds4300-pipeline  | Extracted rows: 65000
+ds4300-pipeline  | Extracted rows: 70000
+ds4300-pipeline  | Extracted rows: 75000
+ds4300-pipeline  | Extracted rows: 80000
+ds4300-pipeline  | Extracted rows: 85000
+ds4300-pipeline  | Extracted rows: 90000
+ds4300-pipeline  | Extracted rows: 95000
+ds4300-pipeline  | Extracted rows: 100000
+ds4300-pipeline  | Extracted rows: 105000
+ds4300-pipeline  | Extracted rows: 110000
+ds4300-pipeline  | Extracted rows: 115000
+ds4300-pipeline  | Extracted rows: 120000
+ds4300-pipeline  | Extracted rows: 125000
+ds4300-pipeline  | Extracted rows: 130000
+ds4300-pipeline  | Extracted rows: 135000
+ds4300-pipeline  | Extracted rows: 140000
+ds4300-pipeline  | Extracted rows: 145000
+ds4300-pipeline  | Extracted rows: 150000
+ds4300-pipeline  | Extracted rows: 155000
+ds4300-pipeline  | Extracted rows: 160000
+ds4300-pipeline  | Extracted rows: 165000
+ds4300-pipeline  | Extracted rows: 170000
+ds4300-pipeline  | Extracted rows: 175000
+ds4300-pipeline  | Extracted rows: 180000
+ds4300-pipeline  | Extracted rows: 185000
+ds4300-pipeline  | Extracted rows: 190000
+ds4300-pipeline  | Extracted rows: 195000
+ds4300-pipeline  | Extracted rows: 200000
+ds4300-pipeline  | Extracted rows: 205000
+ds4300-pipeline  | Extracted rows: 210000
+ds4300-pipeline  | Extracted rows: 215000
+ds4300-pipeline  | Extracted rows: 220000
+ds4300-pipeline  | Extracted rows: 225000
+ds4300-pipeline  | Extracted rows: 230000
+ds4300-pipeline  | Extracted rows: 235000
+ds4300-pipeline  | Extracted rows: 240000
+ds4300-pipeline  | Extracted rows: 245000
+ds4300-pipeline  | Extracted rows: 250000
+ds4300-pipeline  | Extracted rows: 255000
+ds4300-pipeline  | Extracted rows: 260000
+ds4300-pipeline  | Extracted rows: 265000
+ds4300-pipeline  | Extracted rows: 270000
+ds4300-pipeline  | Extracted rows: 275000
+ds4300-pipeline  | Extracted rows: 280000
+ds4300-pipeline  | Extracted rows: 285000
+ds4300-pipeline  | Extracted rows: 290000
+ds4300-pipeline  | Extracted rows: 295000
+ds4300-pipeline  | Extracted rows: 300000
+ds4300-pipeline  | Extracted rows: 305000
+ds4300-pipeline  | Extracted rows: 310000
+ds4300-pipeline  | Extracted rows: 315000
+ds4300-pipeline  | Extracted rows: 320000
+ds4300-pipeline  | Extracted rows: 325000
+ds4300-pipeline  | Extracted rows: 330000
+ds4300-pipeline  | Extracted rows: 335000
+ds4300-pipeline  | Extracted rows: 340000
+ds4300-pipeline  | Extracted rows: 345000
+ds4300-pipeline  | Extracted rows: 350000
+ds4300-pipeline  | Extracted rows: 355000
+ds4300-pipeline  | Extracted rows: 360000
+ds4300-pipeline  | Extracted rows: 365000
+ds4300-pipeline  | Extracted rows: 370000
+ds4300-pipeline  | Extracted rows: 375000
+ds4300-pipeline  | Extracted rows: 380000
+ds4300-pipeline  | Extracted rows: 385000
+ds4300-pipeline  | Extracted rows: 390000
+ds4300-pipeline  | Extracted rows: 395000
+ds4300-pipeline  | Extracted rows: 398468
+ds4300-pipeline  | WDI uploaded successfully
+ds4300-pipeline  | Manifest uploaded successfully
+ds4300-pipeline  | Total extracted rows: 398468
+ds4300-pipeline  | S3 location: s3://development-lakehouse/raw/wdi/2026-12-14/
+ds4300-pipeline  | 
+ds4300-pipeline  | Running extract/extract_countries.py...
+ds4300-pipeline  | Extracted country documents: 254
+ds4300-pipeline  | Countries uploaded successfully
+ds4300-pipeline  | Manifest uploaded successfully
+ds4300-pipeline  | S3 location: s3://development-lakehouse/raw/countries/2026-12-14/
+ds4300-pipeline  | 
+ds4300-pipeline  | Running validation/validate_bronze.py...
+ds4300-pipeline  | 
+ds4300-pipeline  | Dataset: hdi
+ds4300-pipeline  | Source database count: 206
+ds4300-pipeline  | Manifest count: 206
+ds4300-pipeline  | Actual S3 count: 206
+ds4300-pipeline  | Validation: PASSED
+ds4300-pipeline  | 
+ds4300-pipeline  | Dataset: wdi
+ds4300-pipeline  | Source database count: 398468
+ds4300-pipeline  | Manifest count: 398468
+ds4300-pipeline  | Actual S3 count: 398468
+ds4300-pipeline  | Validation: PASSED
+ds4300-pipeline  | 
+ds4300-pipeline  | Dataset: countries
+ds4300-pipeline  | Source database count: 254
+ds4300-pipeline  | Manifest count: 254
+ds4300-pipeline  | Actual S3 count: 254
+ds4300-pipeline  | Validation: PASSED
+ds4300-pipeline  | 
+ds4300-pipeline  | All Bronze datasets passed validation!
+ds4300-pipeline  | 
+ds4300-pipeline  | Bronze extraction pipeline completed successfully!
+ds4300-pipeline  | 
+ds4300-pipeline  | Dataset: hdi
+ds4300-pipeline  | Number of files: 2
+ds4300-pipeline  | raw/hdi/2026-12-14/hdi.csv
+ds4300-pipeline  | raw/hdi/2026-12-14/manifest.json
+ds4300-pipeline  | Duplicate prevention: PASSED
+ds4300-pipeline  | 
+ds4300-pipeline  | Dataset: wdi
+ds4300-pipeline  | Number of files: 2
+ds4300-pipeline  | raw/wdi/2026-12-14/manifest.json
+ds4300-pipeline  | raw/wdi/2026-12-14/wdi.csv
+ds4300-pipeline  | Duplicate prevention: PASSED
+ds4300-pipeline  | 
+ds4300-pipeline  | Dataset: countries
+ds4300-pipeline  | Number of files: 2
+ds4300-pipeline  | raw/countries/2026-12-14/countries.jsonl
+ds4300-pipeline  | raw/countries/2026-12-14/manifest.json
+ds4300-pipeline  | Duplicate prevention: PASSED
+ds4300-pipeline  | 
+ds4300-pipeline  | All duplicate prevention tests passed!
+ds4300-pipeline  | ===== Step 4: clean bronze -> silver =====
+ds4300-pipeline  | 
+ds4300-pipeline  | == WDI  (s3a://development-lakehouse/raw/wdi/2026-12-14)
+ds4300-pipeline  |   [wdi.wdi_country] skipped_file_not_in_bronze: 0 - WDICountry.csv
+ds4300-pipeline  |   [wdi.wdi_series] skipped_file_not_in_bronze: 0 - WDISeries.csv
+ds4300-pipeline  |   [wdi.wdi_indicators] raw_rows_wide: 398,468 - 66 year columns 1960-2025
+ds4300-pipeline  | 26/12/14 00:25:07 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+ds4300-pipeline  |   [wdi.wdi_indicators] cells_total: 26,298,888 
+ds4300-pipeline  |   [wdi.wdi_indicators] empty_cells_dropped: 17,245,824 
+ds4300-pipeline  |   [wdi.wdi_indicators] non_numeric_cells_dropped: 0 
+ds4300-pipeline  |   [wdi.wdi_indicators] null_key_rows_removed: 0 
+ds4300-pipeline  | 26/12/14 00:26:23 ERROR Executor: Exception in task 5.0 in stage 28.0 (TID 30)
+ds4300-pipeline  | org.apache.spark.SparkException: [INTERNAL_ERROR_STORAGE] Unexpected type of BlockId, shuffle_8_24_10_12
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:92)
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:100)
+ds4300-pipeline  | 	at org.apache.spark.storage.ShuffleBlockFetcherIterator.diagnoseCorruption(ShuffleBlockFetcherIterator.scala:1147)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.$anonfun$tryOrFetchFailedException$1(ShuffleBlockFetcherIterator.scala:1387)
+ds4300-pipeline  | 	at scala.Option.map(Option.scala:230)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.tryOrFetchFailedException(ShuffleBlockFetcherIterator.scala:1386)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.read(ShuffleBlockFetcherIterator.scala:1371)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:244)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
+ds4300-pipeline  | 	at java.base/java.io.DataInputStream.read(DataInputStream.java:151)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.read(ByteStreams.java:899)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.readFully(ByteStreams.java:733)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:127)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:110)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$11.next(Iterator.scala:496)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+ds4300-pipeline  | 	at org.apache.spark.InterruptibleIterator.next(InterruptibleIterator.scala:40)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.hashAgg_doAggregateWithKeys_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.sort_addToSorter_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.processNext(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.fetchNextRow(WindowGroupLimitExec.scala:213)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.<init>(WindowGroupLimitExec.scala:219)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory.$anonfun$createEvaluator$4(WindowGroupLimitEvaluatorFactory.scala:50)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory$WindowGroupLimitPartitionEvaluator.eval(WindowGroupLimitEvaluatorFactory.scala:60)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1(WindowGroupLimitExec.scala:89)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1$adapted(WindowGroupLimitExec.scala:87)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2$adapted(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:59)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:104)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+ds4300-pipeline  | 	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+ds4300-pipeline  | 	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ds4300-pipeline  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+ds4300-pipeline  | 26/12/14 00:26:23 ERROR Executor: Exception in task 7.0 in stage 28.0 (TID 32)
+ds4300-pipeline  | org.apache.spark.SparkException: [INTERNAL_ERROR_STORAGE] Unexpected type of BlockId, shuffle_8_24_14_16
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:92)
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:100)
+ds4300-pipeline  | 	at org.apache.spark.storage.ShuffleBlockFetcherIterator.diagnoseCorruption(ShuffleBlockFetcherIterator.scala:1147)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.$anonfun$tryOrFetchFailedException$1(ShuffleBlockFetcherIterator.scala:1387)
+ds4300-pipeline  | 	at scala.Option.map(Option.scala:230)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.tryOrFetchFailedException(ShuffleBlockFetcherIterator.scala:1386)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.read(ShuffleBlockFetcherIterator.scala:1371)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:244)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
+ds4300-pipeline  | 	at java.base/java.io.DataInputStream.read(DataInputStream.java:151)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.read(ByteStreams.java:899)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.readFully(ByteStreams.java:733)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:127)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:110)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$11.next(Iterator.scala:496)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+ds4300-pipeline  | 	at org.apache.spark.InterruptibleIterator.next(InterruptibleIterator.scala:40)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.hashAgg_doAggregateWithKeys_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.sort_addToSorter_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.processNext(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.fetchNextRow(WindowGroupLimitExec.scala:213)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.<init>(WindowGroupLimitExec.scala:219)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory.$anonfun$createEvaluator$4(WindowGroupLimitEvaluatorFactory.scala:50)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory$WindowGroupLimitPartitionEvaluator.eval(WindowGroupLimitEvaluatorFactory.scala:60)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1(WindowGroupLimitExec.scala:89)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1$adapted(WindowGroupLimitExec.scala:87)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2$adapted(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:59)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:104)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+ds4300-pipeline  | 	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+ds4300-pipeline  | 	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ds4300-pipeline  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+ds4300-pipeline  | 26/12/14 00:26:24 WARN TaskSetManager: Lost task 7.0 in stage 28.0 (TID 32) (34c8a7a097d2 executor driver): org.apache.spark.SparkException: [INTERNAL_ERROR_STORAGE] Unexpected type of BlockId, shuffle_8_24_14_16
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:92)
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:100)
+ds4300-pipeline  | 	at org.apache.spark.storage.ShuffleBlockFetcherIterator.diagnoseCorruption(ShuffleBlockFetcherIterator.scala:1147)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.$anonfun$tryOrFetchFailedException$1(ShuffleBlockFetcherIterator.scala:1387)
+ds4300-pipeline  | 	at scala.Option.map(Option.scala:230)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.tryOrFetchFailedException(ShuffleBlockFetcherIterator.scala:1386)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.read(ShuffleBlockFetcherIterator.scala:1371)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:244)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
+ds4300-pipeline  | 	at java.base/java.io.DataInputStream.read(DataInputStream.java:151)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.read(ByteStreams.java:899)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.readFully(ByteStreams.java:733)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:127)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:110)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$11.next(Iterator.scala:496)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+ds4300-pipeline  | 	at org.apache.spark.InterruptibleIterator.next(InterruptibleIterator.scala:40)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.hashAgg_doAggregateWithKeys_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.sort_addToSorter_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.processNext(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.fetchNextRow(WindowGroupLimitExec.scala:213)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.<init>(WindowGroupLimitExec.scala:219)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory.$anonfun$createEvaluator$4(WindowGroupLimitEvaluatorFactory.scala:50)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory$WindowGroupLimitPartitionEvaluator.eval(WindowGroupLimitEvaluatorFactory.scala:60)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1(WindowGroupLimitExec.scala:89)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1$adapted(WindowGroupLimitExec.scala:87)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2$adapted(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:59)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:104)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+ds4300-pipeline  | 	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+ds4300-pipeline  | 	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ds4300-pipeline  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+ds4300-pipeline  | 
+ds4300-pipeline  | 26/12/14 00:26:24 ERROR TaskSetManager: Task 7 in stage 28.0 failed 1 times; aborting job
+ds4300-pipeline  | 26/12/14 00:26:24 WARN TaskSetManager: Lost task 5.0 in stage 28.0 (TID 30) (34c8a7a097d2 executor driver): org.apache.spark.SparkException: [INTERNAL_ERROR_STORAGE] Unexpected type of BlockId, shuffle_8_24_10_12
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:92)
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:100)
+ds4300-pipeline  | 	at org.apache.spark.storage.ShuffleBlockFetcherIterator.diagnoseCorruption(ShuffleBlockFetcherIterator.scala:1147)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.$anonfun$tryOrFetchFailedException$1(ShuffleBlockFetcherIterator.scala:1387)
+ds4300-pipeline  | 	at scala.Option.map(Option.scala:230)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.tryOrFetchFailedException(ShuffleBlockFetcherIterator.scala:1386)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.read(ShuffleBlockFetcherIterator.scala:1371)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:244)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
+ds4300-pipeline  | 	at java.base/java.io.DataInputStream.read(DataInputStream.java:151)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.read(ByteStreams.java:899)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.readFully(ByteStreams.java:733)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:127)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:110)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$11.next(Iterator.scala:496)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+ds4300-pipeline  | 	at org.apache.spark.InterruptibleIterator.next(InterruptibleIterator.scala:40)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.hashAgg_doAggregateWithKeys_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.sort_addToSorter_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.processNext(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.fetchNextRow(WindowGroupLimitExec.scala:213)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.<init>(WindowGroupLimitExec.scala:219)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory.$anonfun$createEvaluator$4(WindowGroupLimitEvaluatorFactory.scala:50)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory$WindowGroupLimitPartitionEvaluator.eval(WindowGroupLimitEvaluatorFactory.scala:60)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1(WindowGroupLimitExec.scala:89)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1$adapted(WindowGroupLimitExec.scala:87)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2$adapted(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:59)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:104)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+ds4300-pipeline  | 	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+ds4300-pipeline  | 	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ds4300-pipeline  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+ds4300-pipeline  | 
+ds4300-pipeline  | 26/12/14 00:26:28 WARN TaskSetManager: Lost task 3.0 in stage 28.0 (TID 28) (34c8a7a097d2 executor driver): TaskKilled (Stage cancelled: Job aborted due to stage failure: Task 7 in stage 28.0 failed 1 times, most recent failure: Lost task 7.0 in stage 28.0 (TID 32) (34c8a7a097d2 executor driver): org.apache.spark.SparkException: [INTERNAL_ERROR_STORAGE] Unexpected type of BlockId, shuffle_8_24_14_16
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:92)
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:100)
+ds4300-pipeline  | 	at org.apache.spark.storage.ShuffleBlockFetcherIterator.diagnoseCorruption(ShuffleBlockFetcherIterator.scala:1147)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.$anonfun$tryOrFetchFailedException$1(ShuffleBlockFetcherIterator.scala:1387)
+ds4300-pipeline  | 	at scala.Option.map(Option.scala:230)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.tryOrFetchFailedException(ShuffleBlockFetcherIterator.scala:1386)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.read(ShuffleBlockFetcherIterator.scala:1371)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:244)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
+ds4300-pipeline  | 	at java.base/java.io.DataInputStream.read(DataInputStream.java:151)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.read(ByteStreams.java:899)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.readFully(ByteStreams.java:733)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:127)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:110)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$11.next(Iterator.scala:496)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+ds4300-pipeline  | 	at org.apache.spark.InterruptibleIterator.next(InterruptibleIterator.scala:40)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.hashAgg_doAggregateWithKeys_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.sort_addToSorter_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.processNext(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.fetchNextRow(WindowGroupLimitExec.scala:213)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.<init>(WindowGroupLimitExec.scala:219)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory.$anonfun$createEvaluator$4(WindowGroupLimitEvaluatorFactory.scala:50)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory$WindowGroupLimitPartitionEvaluator.eval(WindowGroupLimitEvaluatorFactory.scala:60)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1(WindowGroupLimitExec.scala:89)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1$adapted(WindowGroupLimitExec.scala:87)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2$adapted(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:59)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:104)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+ds4300-pipeline  | 	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+ds4300-pipeline  | 	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ds4300-pipeline  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+ds4300-pipeline  | 
+ds4300-pipeline  | Driver stacktrace:)
+ds4300-pipeline  | 26/12/14 00:26:28 WARN TaskSetManager: Lost task 2.0 in stage 28.0 (TID 27) (34c8a7a097d2 executor driver): TaskKilled (Stage cancelled: Job aborted due to stage failure: Task 7 in stage 28.0 failed 1 times, most recent failure: Lost task 7.0 in stage 28.0 (TID 32) (34c8a7a097d2 executor driver): org.apache.spark.SparkException: [INTERNAL_ERROR_STORAGE] Unexpected type of BlockId, shuffle_8_24_14_16
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:92)
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:100)
+ds4300-pipeline  | 	at org.apache.spark.storage.ShuffleBlockFetcherIterator.diagnoseCorruption(ShuffleBlockFetcherIterator.scala:1147)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.$anonfun$tryOrFetchFailedException$1(ShuffleBlockFetcherIterator.scala:1387)
+ds4300-pipeline  | 	at scala.Option.map(Option.scala:230)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.tryOrFetchFailedException(ShuffleBlockFetcherIterator.scala:1386)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.read(ShuffleBlockFetcherIterator.scala:1371)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:244)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
+ds4300-pipeline  | 	at java.base/java.io.DataInputStream.read(DataInputStream.java:151)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.read(ByteStreams.java:899)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.readFully(ByteStreams.java:733)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:127)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:110)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$11.next(Iterator.scala:496)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+ds4300-pipeline  | 	at org.apache.spark.InterruptibleIterator.next(InterruptibleIterator.scala:40)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.hashAgg_doAggregateWithKeys_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.sort_addToSorter_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.processNext(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.fetchNextRow(WindowGroupLimitExec.scala:213)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.<init>(WindowGroupLimitExec.scala:219)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory.$anonfun$createEvaluator$4(WindowGroupLimitEvaluatorFactory.scala:50)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory$WindowGroupLimitPartitionEvaluator.eval(WindowGroupLimitEvaluatorFactory.scala:60)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1(WindowGroupLimitExec.scala:89)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1$adapted(WindowGroupLimitExec.scala:87)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2$adapted(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:59)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:104)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+ds4300-pipeline  | 	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+ds4300-pipeline  | 	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ds4300-pipeline  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+ds4300-pipeline  | 
+ds4300-pipeline  | Driver stacktrace:)
+ds4300-pipeline  | 26/12/14 00:26:28 WARN TaskSetManager: Lost task 4.0 in stage 28.0 (TID 29) (34c8a7a097d2 executor driver): TaskKilled (Stage cancelled: Job aborted due to stage failure: Task 7 in stage 28.0 failed 1 times, most recent failure: Lost task 7.0 in stage 28.0 (TID 32) (34c8a7a097d2 executor driver): org.apache.spark.SparkException: [INTERNAL_ERROR_STORAGE] Unexpected type of BlockId, shuffle_8_24_14_16
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:92)
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:100)
+ds4300-pipeline  | 	at org.apache.spark.storage.ShuffleBlockFetcherIterator.diagnoseCorruption(ShuffleBlockFetcherIterator.scala:1147)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.$anonfun$tryOrFetchFailedException$1(ShuffleBlockFetcherIterator.scala:1387)
+ds4300-pipeline  | 	at scala.Option.map(Option.scala:230)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.tryOrFetchFailedException(ShuffleBlockFetcherIterator.scala:1386)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.read(ShuffleBlockFetcherIterator.scala:1371)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:244)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
+ds4300-pipeline  | 	at java.base/java.io.DataInputStream.read(DataInputStream.java:151)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.read(ByteStreams.java:899)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.readFully(ByteStreams.java:733)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:127)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:110)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$11.next(Iterator.scala:496)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+ds4300-pipeline  | 	at org.apache.spark.InterruptibleIterator.next(InterruptibleIterator.scala:40)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.hashAgg_doAggregateWithKeys_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.sort_addToSorter_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.processNext(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.fetchNextRow(WindowGroupLimitExec.scala:213)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.<init>(WindowGroupLimitExec.scala:219)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory.$anonfun$createEvaluator$4(WindowGroupLimitEvaluatorFactory.scala:50)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory$WindowGroupLimitPartitionEvaluator.eval(WindowGroupLimitEvaluatorFactory.scala:60)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1(WindowGroupLimitExec.scala:89)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1$adapted(WindowGroupLimitExec.scala:87)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2$adapted(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:59)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:104)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+ds4300-pipeline  | 	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+ds4300-pipeline  | 	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ds4300-pipeline  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+ds4300-pipeline  | 
+ds4300-pipeline  | Driver stacktrace:)
+ds4300-pipeline  | 26/12/14 00:26:28 WARN TaskSetManager: Lost task 0.0 in stage 28.0 (TID 25) (34c8a7a097d2 executor driver): TaskKilled (Stage cancelled: Job aborted due to stage failure: Task 7 in stage 28.0 failed 1 times, most recent failure: Lost task 7.0 in stage 28.0 (TID 32) (34c8a7a097d2 executor driver): org.apache.spark.SparkException: [INTERNAL_ERROR_STORAGE] Unexpected type of BlockId, shuffle_8_24_14_16
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:92)
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:100)
+ds4300-pipeline  | 	at org.apache.spark.storage.ShuffleBlockFetcherIterator.diagnoseCorruption(ShuffleBlockFetcherIterator.scala:1147)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.$anonfun$tryOrFetchFailedException$1(ShuffleBlockFetcherIterator.scala:1387)
+ds4300-pipeline  | 	at scala.Option.map(Option.scala:230)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.tryOrFetchFailedException(ShuffleBlockFetcherIterator.scala:1386)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.read(ShuffleBlockFetcherIterator.scala:1371)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:244)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
+ds4300-pipeline  | 	at java.base/java.io.DataInputStream.read(DataInputStream.java:151)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.read(ByteStreams.java:899)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.readFully(ByteStreams.java:733)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:127)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:110)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$11.next(Iterator.scala:496)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+ds4300-pipeline  | 	at org.apache.spark.InterruptibleIterator.next(InterruptibleIterator.scala:40)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.hashAgg_doAggregateWithKeys_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.sort_addToSorter_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.processNext(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.fetchNextRow(WindowGroupLimitExec.scala:213)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.<init>(WindowGroupLimitExec.scala:219)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory.$anonfun$createEvaluator$4(WindowGroupLimitEvaluatorFactory.scala:50)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory$WindowGroupLimitPartitionEvaluator.eval(WindowGroupLimitEvaluatorFactory.scala:60)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1(WindowGroupLimitExec.scala:89)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1$adapted(WindowGroupLimitExec.scala:87)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2$adapted(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:59)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:104)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+ds4300-pipeline  | 	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+ds4300-pipeline  | 	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ds4300-pipeline  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+ds4300-pipeline  | 
+ds4300-pipeline  | Driver stacktrace:)
+ds4300-pipeline  | 26/12/14 00:26:28 WARN TaskSetManager: Lost task 6.0 in stage 28.0 (TID 31) (34c8a7a097d2 executor driver): TaskKilled (Stage cancelled: Job aborted due to stage failure: Task 7 in stage 28.0 failed 1 times, most recent failure: Lost task 7.0 in stage 28.0 (TID 32) (34c8a7a097d2 executor driver): org.apache.spark.SparkException: [INTERNAL_ERROR_STORAGE] Unexpected type of BlockId, shuffle_8_24_14_16
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:92)
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:100)
+ds4300-pipeline  | 	at org.apache.spark.storage.ShuffleBlockFetcherIterator.diagnoseCorruption(ShuffleBlockFetcherIterator.scala:1147)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.$anonfun$tryOrFetchFailedException$1(ShuffleBlockFetcherIterator.scala:1387)
+ds4300-pipeline  | 	at scala.Option.map(Option.scala:230)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.tryOrFetchFailedException(ShuffleBlockFetcherIterator.scala:1386)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.read(ShuffleBlockFetcherIterator.scala:1371)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:244)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
+ds4300-pipeline  | 	at java.base/java.io.DataInputStream.read(DataInputStream.java:151)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.read(ByteStreams.java:899)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.readFully(ByteStreams.java:733)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:127)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:110)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$11.next(Iterator.scala:496)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+ds4300-pipeline  | 	at org.apache.spark.InterruptibleIterator.next(InterruptibleIterator.scala:40)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.hashAgg_doAggregateWithKeys_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.sort_addToSorter_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.processNext(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.fetchNextRow(WindowGroupLimitExec.scala:213)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.<init>(WindowGroupLimitExec.scala:219)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory.$anonfun$createEvaluator$4(WindowGroupLimitEvaluatorFactory.scala:50)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory$WindowGroupLimitPartitionEvaluator.eval(WindowGroupLimitEvaluatorFactory.scala:60)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1(WindowGroupLimitExec.scala:89)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1$adapted(WindowGroupLimitExec.scala:87)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2$adapted(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:59)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:104)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+ds4300-pipeline  | 	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+ds4300-pipeline  | 	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ds4300-pipeline  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+ds4300-pipeline  | 
+ds4300-pipeline  | Driver stacktrace:)
+ds4300-pipeline  | 26/12/14 00:26:29 WARN TaskSetManager: Lost task 1.0 in stage 28.0 (TID 26) (34c8a7a097d2 executor driver): TaskKilled (Stage cancelled: Job aborted due to stage failure: Task 7 in stage 28.0 failed 1 times, most recent failure: Lost task 7.0 in stage 28.0 (TID 32) (34c8a7a097d2 executor driver): org.apache.spark.SparkException: [INTERNAL_ERROR_STORAGE] Unexpected type of BlockId, shuffle_8_24_14_16
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:92)
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:100)
+ds4300-pipeline  | 	at org.apache.spark.storage.ShuffleBlockFetcherIterator.diagnoseCorruption(ShuffleBlockFetcherIterator.scala:1147)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.$anonfun$tryOrFetchFailedException$1(ShuffleBlockFetcherIterator.scala:1387)
+ds4300-pipeline  | 	at scala.Option.map(Option.scala:230)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.tryOrFetchFailedException(ShuffleBlockFetcherIterator.scala:1386)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.read(ShuffleBlockFetcherIterator.scala:1371)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:244)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
+ds4300-pipeline  | 	at java.base/java.io.DataInputStream.read(DataInputStream.java:151)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.read(ByteStreams.java:899)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.readFully(ByteStreams.java:733)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:127)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:110)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$11.next(Iterator.scala:496)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+ds4300-pipeline  | 	at org.apache.spark.InterruptibleIterator.next(InterruptibleIterator.scala:40)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.hashAgg_doAggregateWithKeys_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.sort_addToSorter_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.processNext(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.fetchNextRow(WindowGroupLimitExec.scala:213)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.<init>(WindowGroupLimitExec.scala:219)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory.$anonfun$createEvaluator$4(WindowGroupLimitEvaluatorFactory.scala:50)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory$WindowGroupLimitPartitionEvaluator.eval(WindowGroupLimitEvaluatorFactory.scala:60)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1(WindowGroupLimitExec.scala:89)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1$adapted(WindowGroupLimitExec.scala:87)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2$adapted(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:59)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:104)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+ds4300-pipeline  | 	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+ds4300-pipeline  | 	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ds4300-pipeline  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+ds4300-pipeline  | 
+ds4300-pipeline  | Driver stacktrace:)
+ds4300-pipeline  | Traceback (most recent call last):
+ds4300-pipeline  |   File "/home/iceberg/project/transform/run_transform.py", line 39, in <module>
+ds4300-pipeline  |     main(args)
+ds4300-pipeline  |   File "/home/iceberg/project/transform/run_transform.py", line 25, in main
+ds4300-pipeline  |     JOBS[name](spark, log)
+ds4300-pipeline  |   File "/home/iceberg/project/transform/clean_wdi.py", line 39, in clean_wdi
+ds4300-pipeline  |     clean_wdi_indicators(spark, log, folder, main_file)
+ds4300-pipeline  |   File "/home/iceberg/project/transform/clean_wdi.py", line 128, in clean_wdi_indicators
+ds4300-pipeline  |     facts = dedupe(facts, ["country_code", "indicator_code", "year"], log, DS, "wdi_indicators")
+ds4300-pipeline  |   File "/home/iceberg/project/transform/common.py", line 319, in dedupe
+ds4300-pipeline  |     n_out = out.count()
+ds4300-pipeline  |   File "/usr/local/lib/python3.10/site-packages/pyspark/python/lib/pyspark.zip/pyspark/sql/dataframe.py", line 1240, in count
+ds4300-pipeline  |   File "/usr/local/lib/python3.10/site-packages/pyspark/python/lib/py4j-0.10.9.7-src.zip/py4j/java_gateway.py", line 1322, in __call__
+ds4300-pipeline  |   File "/usr/local/lib/python3.10/site-packages/pyspark/python/lib/pyspark.zip/pyspark/errors/exceptions/captured.py", line 179, in deco
+ds4300-pipeline  |   File "/usr/local/lib/python3.10/site-packages/pyspark/python/lib/py4j-0.10.9.7-src.zip/py4j/protocol.py", line 326, in get_return_value
+ds4300-pipeline  | py4j.protocol.Py4JJavaError: An error occurred while calling o346.count.
+ds4300-pipeline  | : org.apache.spark.SparkException: Job aborted due to stage failure: Task 7 in stage 28.0 failed 1 times, most recent failure: Lost task 7.0 in stage 28.0 (TID 32) (34c8a7a097d2 executor driver): org.apache.spark.SparkException: [INTERNAL_ERROR_STORAGE] Unexpected type of BlockId, shuffle_8_24_14_16
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:92)
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:100)
+ds4300-pipeline  | 	at org.apache.spark.storage.ShuffleBlockFetcherIterator.diagnoseCorruption(ShuffleBlockFetcherIterator.scala:1147)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.$anonfun$tryOrFetchFailedException$1(ShuffleBlockFetcherIterator.scala:1387)
+ds4300-pipeline  | 	at scala.Option.map(Option.scala:230)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.tryOrFetchFailedException(ShuffleBlockFetcherIterator.scala:1386)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.read(ShuffleBlockFetcherIterator.scala:1371)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:244)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
+ds4300-pipeline  | 	at java.base/java.io.DataInputStream.read(DataInputStream.java:151)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.read(ByteStreams.java:899)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.readFully(ByteStreams.java:733)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:127)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:110)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$11.next(Iterator.scala:496)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+ds4300-pipeline  | 	at org.apache.spark.InterruptibleIterator.next(InterruptibleIterator.scala:40)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.hashAgg_doAggregateWithKeys_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.sort_addToSorter_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.processNext(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.fetchNextRow(WindowGroupLimitExec.scala:213)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.<init>(WindowGroupLimitExec.scala:219)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory.$anonfun$createEvaluator$4(WindowGroupLimitEvaluatorFactory.scala:50)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory$WindowGroupLimitPartitionEvaluator.eval(WindowGroupLimitEvaluatorFactory.scala:60)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1(WindowGroupLimitExec.scala:89)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1$adapted(WindowGroupLimitExec.scala:87)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2$adapted(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:59)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:104)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+ds4300-pipeline  | 	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+ds4300-pipeline  | 	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ds4300-pipeline  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+ds4300-pipeline  | 
+ds4300-pipeline  | Driver stacktrace:
+ds4300-pipeline  | 	at org.apache.spark.scheduler.DAGScheduler.failJobAndIndependentStages(DAGScheduler.scala:2856)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2(DAGScheduler.scala:2792)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.DAGScheduler.$anonfun$abortStage$2$adapted(DAGScheduler.scala:2791)
+ds4300-pipeline  | 	at scala.collection.mutable.ResizableArray.foreach(ResizableArray.scala:62)
+ds4300-pipeline  | 	at scala.collection.mutable.ResizableArray.foreach$(ResizableArray.scala:55)
+ds4300-pipeline  | 	at scala.collection.mutable.ArrayBuffer.foreach(ArrayBuffer.scala:49)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.DAGScheduler.abortStage(DAGScheduler.scala:2791)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1(DAGScheduler.scala:1247)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.DAGScheduler.$anonfun$handleTaskSetFailed$1$adapted(DAGScheduler.scala:1247)
+ds4300-pipeline  | 	at scala.Option.foreach(Option.scala:407)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.DAGScheduler.handleTaskSetFailed(DAGScheduler.scala:1247)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.doOnReceive(DAGScheduler.scala:3060)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:2994)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.DAGSchedulerEventProcessLoop.onReceive(DAGScheduler.scala:2983)
+ds4300-pipeline  | 	at org.apache.spark.util.EventLoop$$anon$1.run(EventLoop.scala:49)
+ds4300-pipeline  | Caused by: org.apache.spark.SparkException: [INTERNAL_ERROR_STORAGE] Unexpected type of BlockId, shuffle_8_24_14_16
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:92)
+ds4300-pipeline  | 	at org.apache.spark.SparkException$.internalError(SparkException.scala:100)
+ds4300-pipeline  | 	at org.apache.spark.storage.ShuffleBlockFetcherIterator.diagnoseCorruption(ShuffleBlockFetcherIterator.scala:1147)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.$anonfun$tryOrFetchFailedException$1(ShuffleBlockFetcherIterator.scala:1387)
+ds4300-pipeline  | 	at scala.Option.map(Option.scala:230)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.tryOrFetchFailedException(ShuffleBlockFetcherIterator.scala:1386)
+ds4300-pipeline  | 	at org.apache.spark.storage.BufferReleasingInputStream.read(ShuffleBlockFetcherIterator.scala:1371)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:244)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:284)
+ds4300-pipeline  | 	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:343)
+ds4300-pipeline  | 	at java.base/java.io.DataInputStream.read(DataInputStream.java:151)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.read(ByteStreams.java:899)
+ds4300-pipeline  | 	at org.sparkproject.guava.io.ByteStreams.readFully(ByteStreams.java:733)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:127)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.UnsafeRowSerializerInstance$$anon$2$$anon$3.next(UnsafeRowSerializer.scala:110)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$11.next(Iterator.scala:496)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.util.CompletionIterator.next(CompletionIterator.scala:29)
+ds4300-pipeline  | 	at org.apache.spark.InterruptibleIterator.next(InterruptibleIterator.scala:40)
+ds4300-pipeline  | 	at scala.collection.Iterator$$anon$10.next(Iterator.scala:461)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.hashAgg_doAggregateWithKeys_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.sort_addToSorter_0$(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage2.processNext(Unknown Source)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.fetchNextRow(WindowGroupLimitExec.scala:213)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.GroupedLimitIterator.<init>(WindowGroupLimitExec.scala:219)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory.$anonfun$createEvaluator$4(WindowGroupLimitEvaluatorFactory.scala:50)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitEvaluatorFactory$WindowGroupLimitPartitionEvaluator.eval(WindowGroupLimitEvaluatorFactory.scala:60)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1(WindowGroupLimitExec.scala:89)
+ds4300-pipeline  | 	at org.apache.spark.sql.execution.window.WindowGroupLimitExec.$anonfun$doExecute$1$adapted(WindowGroupLimitExec.scala:87)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsWithIndexInternal$2$adapted(RDD.scala:880)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+ds4300-pipeline  | 	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+ds4300-pipeline  | 	at org.apache.spark.shuffle.ShuffleWriteProcessor.write(ShuffleWriteProcessor.scala:59)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:104)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.ShuffleMapTask.runTask(ShuffleMapTask.scala:54)
+ds4300-pipeline  | 	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+ds4300-pipeline  | 	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+ds4300-pipeline  | 	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+ds4300-pipeline  | 	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+ds4300-pipeline  | 	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+ds4300-pipeline  | 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+ds4300-pipeline  | 	at java.base/java.lang.Thread.run(Thread.java:840)
+ds4300-pipeline  | 
+ds4300-pipeline  | ===== Step 2: load source systems (Postgres + MongoDB) =====
+ds4300-pipeline  | Original HDI rows: 206
+ds4300-pipeline  | PostgreSQL HDI rows: 206
+ds4300-pipeline  | HDI loading complete!
+ds4300-pipeline  | Loaded rows: 10000
+ds4300-pipeline  | Loaded rows: 20000
+ds4300-pipeline  | Loaded rows: 30000
+ds4300-pipeline  | Loaded rows: 40000
+ds4300-pipeline  | Loaded rows: 50000
+ds4300-pipeline  | Loaded rows: 60000
+ds4300-pipeline  | Loaded rows: 70000
+ds4300-pipeline  | Loaded rows: 80000
+ds4300-pipeline  | Loaded rows: 90000
+ds4300-pipeline  | Loaded rows: 100000
+ds4300-pipeline  | Loaded rows: 110000
+ds4300-pipeline  | Loaded rows: 120000
+ds4300-pipeline  | Loaded rows: 130000
+ds4300-pipeline  | Loaded rows: 140000
+ds4300-pipeline  | Loaded rows: 150000
+ds4300-pipeline  | Loaded rows: 160000
+ds4300-pipeline  | Loaded rows: 170000
+ds4300-pipeline  | Loaded rows: 180000
+ds4300-pipeline  | Loaded rows: 190000
+ds4300-pipeline  | Loaded rows: 200000
+ds4300-pipeline  | Loaded rows: 210000
+ds4300-pipeline  | Loaded rows: 220000
+ds4300-pipeline  | Loaded rows: 230000
+ds4300-pipeline  | Loaded rows: 240000
+ds4300-pipeline  | Loaded rows: 250000
+ds4300-pipeline  | Loaded rows: 260000
+ds4300-pipeline  | Loaded rows: 270000
+ds4300-pipeline  | Loaded rows: 280000
+ds4300-pipeline  | Loaded rows: 290000
+ds4300-pipeline  | Loaded rows: 300000
+ds4300-pipeline  | Loaded rows: 310000
+ds4300-pipeline  | Loaded rows: 320000
+ds4300-pipeline  | Loaded rows: 330000
+ds4300-pipeline  | Loaded rows: 340000
+ds4300-pipeline  | Loaded rows: 350000
+ds4300-pipeline  | Loaded rows: 360000
+ds4300-pipeline  | Loaded rows: 370000
+ds4300-pipeline  | Loaded rows: 380000
+ds4300-pipeline  | Loaded rows: 390000
+ds4300-pipeline  | Original WDI rows: 398468
+ds4300-pipeline  | PostgreSQL WDI rows: 398468
+ds4300-pipeline  | WDI loading complete!
+ds4300-pipeline  | countries_page1.json: 100 records
+ds4300-pipeline  | countries_page2.json: 100 records
+ds4300-pipeline  | countries_page3.json: 54 records
+ds4300-pipeline  | Original country records: 254
+ds4300-pipeline  | MongoDB country documents: 254
+ds4300-pipeline  | REST Countries loading complete!
+ds4300-pipeline  | ===== Step 3: extract to bronze (raw/ in S3) =====
+ds4300-pipeline  | 
+ds4300-pipeline  | Running extract/setup_s3.py...
+ds4300-pipeline  | Bucket already exists: development-lakehouse
+ds4300-pipeline  | 
+ds4300-pipeline  | Available S3 buckets:
+ds4300-pipeline  | development-lakehouse
+ds4300-pipeline  | 
+ds4300-pipeline  | Running extract/extract_hdi.py...
+ds4300-pipeline  | Extracted HDI rows: 206
+ds4300-pipeline  | HDI uploaded successfully
+ds4300-pipeline  | Manifest uploaded successfully
+ds4300-pipeline  | S3 location: s3://development-lakehouse/raw/hdi/2026-12-14/
+ds4300-pipeline  | 
+ds4300-pipeline  | Running extract/extract_wdi.py...
+ds4300-pipeline  | Extracted rows: 5000
+ds4300-pipeline  | Extracted rows: 10000
+ds4300-pipeline  | Extracted rows: 15000
+ds4300-pipeline  | Extracted rows: 20000
+ds4300-pipeline  | Extracted rows: 25000
+ds4300-pipeline  | Extracted rows: 30000
+ds4300-pipeline  | Extracted rows: 35000
+ds4300-pipeline  | Extracted rows: 40000
+ds4300-pipeline  | Extracted rows: 45000
+ds4300-pipeline  | Extracted rows: 50000
+ds4300-pipeline  | Extracted rows: 55000
+ds4300-pipeline  | Extracted rows: 60000
+ds4300-pipeline  | Extracted rows: 65000
+ds4300-pipeline  | Extracted rows: 70000
+ds4300-pipeline  | Extracted rows: 75000
+ds4300-pipeline  | Extracted rows: 80000
+ds4300-pipeline  | Extracted rows: 85000
+ds4300-pipeline  | Extracted rows: 90000
+ds4300-pipeline  | Extracted rows: 95000
+ds4300-pipeline  | Extracted rows: 100000
+ds4300-pipeline  | Extracted rows: 105000
+ds4300-pipeline  | Extracted rows: 110000
+ds4300-pipeline  | Extracted rows: 115000
+ds4300-pipeline  | Extracted rows: 120000
+ds4300-pipeline  | Extracted rows: 125000
+ds4300-pipeline  | Extracted rows: 130000
+ds4300-pipeline  | Extracted rows: 135000
+ds4300-pipeline  | Extracted rows: 140000
+ds4300-pipeline  | Extracted rows: 145000
+ds4300-pipeline  | Extracted rows: 150000
+ds4300-pipeline  | Extracted rows: 155000
+ds4300-pipeline  | Extracted rows: 160000
+ds4300-pipeline  | Extracted rows: 165000
+ds4300-pipeline  | Extracted rows: 170000
+ds4300-pipeline  | Extracted rows: 175000
+ds4300-pipeline  | Extracted rows: 180000
+ds4300-pipeline  | Extracted rows: 185000
+ds4300-pipeline  | Extracted rows: 190000
+ds4300-pipeline  | Extracted rows: 195000
+ds4300-pipeline  | Extracted rows: 200000
+ds4300-pipeline  | Extracted rows: 205000
+ds4300-pipeline  | Extracted rows: 210000
+ds4300-pipeline  | Extracted rows: 215000
+ds4300-pipeline  | Extracted rows: 220000
+ds4300-pipeline  | Extracted rows: 225000
+ds4300-pipeline  | Extracted rows: 230000
+ds4300-pipeline  | Extracted rows: 235000
+ds4300-pipeline  | Extracted rows: 240000
+ds4300-pipeline  | Extracted rows: 245000
+ds4300-pipeline  | Extracted rows: 250000
+ds4300-pipeline  | Extracted rows: 255000
+ds4300-pipeline  | Extracted rows: 260000
+ds4300-pipeline  | Extracted rows: 265000
+ds4300-pipeline  | Extracted rows: 270000
+ds4300-pipeline  | Extracted rows: 275000
+ds4300-pipeline  | Extracted rows: 280000
+ds4300-pipeline  | Extracted rows: 285000
+ds4300-pipeline  | Extracted rows: 290000
+ds4300-pipeline  | Extracted rows: 295000
+ds4300-pipeline  | Extracted rows: 300000
+ds4300-pipeline  | Extracted rows: 305000
+ds4300-pipeline  | Extracted rows: 310000
+ds4300-pipeline  | Extracted rows: 315000
+ds4300-pipeline  | Extracted rows: 320000
+ds4300-pipeline  | Extracted rows: 325000
+ds4300-pipeline  | Extracted rows: 330000
+ds4300-pipeline  | Extracted rows: 335000
+ds4300-pipeline  | Extracted rows: 340000
+ds4300-pipeline  | Extracted rows: 345000
+ds4300-pipeline  | Extracted rows: 350000
+ds4300-pipeline  | Extracted rows: 355000
+ds4300-pipeline  | Extracted rows: 360000
+ds4300-pipeline  | Extracted rows: 365000
+ds4300-pipeline  | Extracted rows: 370000
+ds4300-pipeline  | Extracted rows: 375000
+ds4300-pipeline  | Extracted rows: 380000
+ds4300-pipeline  | Extracted rows: 385000
+ds4300-pipeline  | Extracted rows: 390000
+ds4300-pipeline  | Extracted rows: 395000
+ds4300-pipeline  | Extracted rows: 398468
+ds4300-pipeline  | WDI uploaded successfully
+ds4300-pipeline  | Manifest uploaded successfully
+ds4300-pipeline  | Total extracted rows: 398468
+ds4300-pipeline  | S3 location: s3://development-lakehouse/raw/wdi/2026-12-14/
+ds4300-pipeline  | 
+ds4300-pipeline  | Running extract/extract_countries.py...
+ds4300-pipeline  | Extracted country documents: 254
+ds4300-pipeline  | Countries uploaded successfully
+ds4300-pipeline  | Manifest uploaded successfully
+ds4300-pipeline  | S3 location: s3://development-lakehouse/raw/countries/2026-12-14/
+ds4300-pipeline  | 
+ds4300-pipeline  | Running validation/validate_bronze.py...
+ds4300-pipeline  | 
+ds4300-pipeline  | Dataset: hdi
+ds4300-pipeline  | Source database count: 206
+ds4300-pipeline  | Manifest count: 206
+ds4300-pipeline  | Actual S3 count: 206
+ds4300-pipeline  | Validation: PASSED
+ds4300-pipeline  | 
+ds4300-pipeline  | Dataset: wdi
+ds4300-pipeline  | Source database count: 398468
+ds4300-pipeline  | Manifest count: 398468
+ds4300-pipeline  | Actual S3 count: 398468
+ds4300-pipeline  | Validation: PASSED
+ds4300-pipeline  | 
+ds4300-pipeline  | Dataset: countries
+ds4300-pipeline  | Source database count: 254
+ds4300-pipeline  | Manifest count: 254
+ds4300-pipeline  | Actual S3 count: 254
+ds4300-pipeline  | Validation: PASSED
+ds4300-pipeline  | 
+ds4300-pipeline  | All Bronze datasets passed validation!
+ds4300-pipeline  | 
+ds4300-pipeline  | Bronze extraction pipeline completed successfully!
+ds4300-pipeline  | 
+ds4300-pipeline  | Dataset: hdi
+ds4300-pipeline  | Number of files: 2
+ds4300-pipeline  | raw/hdi/2026-12-14/hdi.csv
+ds4300-pipeline  | raw/hdi/2026-12-14/manifest.json
+ds4300-pipeline  | Duplicate prevention: PASSED
+ds4300-pipeline  | 
+ds4300-pipeline  | Dataset: wdi
+ds4300-pipeline  | Number of files: 2
+ds4300-pipeline  | raw/wdi/2026-12-14/manifest.json
+ds4300-pipeline  | raw/wdi/2026-12-14/wdi.csv
+ds4300-pipeline  | Duplicate prevention: PASSED
+ds4300-pipeline  | 
+ds4300-pipeline  | Dataset: countries
+ds4300-pipeline  | Number of files: 2
+ds4300-pipeline  | raw/countries/2026-12-14/countries.jsonl
+ds4300-pipeline  | raw/countries/2026-12-14/manifest.json
+ds4300-pipeline  | Duplicate prevention: PASSED
+ds4300-pipeline  | 
+ds4300-pipeline  | All duplicate prevention tests passed!
+ds4300-pipeline  | ===== Step 4: clean bronze -> silver =====
+ds4300-pipeline  | 26/12/14 00:42:34 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+ds4300-pipeline  | 
+ds4300-pipeline  | == WDI  (s3a://development-lakehouse/raw/wdi/2026-12-14)
+ds4300-pipeline  |   [wdi.wdi_country] skipped_file_not_in_bronze: 0 - WDICountry.csv
+ds4300-pipeline  |   [wdi.wdi_series] skipped_file_not_in_bronze: 0 - WDISeries.csv
+ds4300-pipeline  |   [wdi.wdi_indicators] raw_rows_wide: 398,468 - 66 year columns 1960-2025
+ds4300-pipeline  | 26/12/14 00:42:40 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+ds4300-pipeline  |   [wdi.wdi_indicators] cells_total: 26,298,888 
+ds4300-pipeline  |   [wdi.wdi_indicators] empty_cells_dropped: 17,245,824 
+ds4300-pipeline  |   [wdi.wdi_indicators] non_numeric_cells_dropped: 0 
+ds4300-pipeline  |   [wdi.wdi_indicators] null_key_rows_removed: 0 
+ds4300-pipeline  |   [wdi.wdi_indicators] rows_before_dedup: 9,053,064 
+ds4300-pipeline  |   [wdi.wdi_indicators] exact_duplicates_removed: 0 
+ds4300-pipeline  |   [wdi.wdi_indicators] key_conflicts_removed: 0 - key=country_code,indicator_code,year
+ds4300-pipeline  |   [wdi.wdi_indicators] rows_written: 9,053,064 
+ds4300-pipeline  | 
+ds4300-pipeline  | == HDI  (s3a://development-lakehouse/raw/hdi/2026-12-14)
+ds4300-pipeline  |   [hdi.hdi_raw] raw_rows: 206 
+ds4300-pipeline  |   [hdi.hdi_raw] garbled_name_rows: 0 
+ds4300-pipeline  |   [hdi.hdi_country] null_key_rows_removed: 0 
+ds4300-pipeline  |   [hdi.hdi_country] rows_before_dedup: 206 
+ds4300-pipeline  |   [hdi.hdi_country] exact_duplicates_removed: 0 
+ds4300-pipeline  |   [hdi.hdi_country] key_conflicts_removed: 0 - key=iso3
+ds4300-pipeline  |   [hdi.hdi_country] aggregates_flagged: 11 
+ds4300-pipeline  |   [hdi.hdi_country] rows_written: 206 
+ds4300-pipeline  |   [hdi.hdi_indicators] cells_total: 243,080 - 1180 metric_year columns
+ds4300-pipeline  |   [hdi.hdi_indicators] empty_cells_dropped: 28,638 
+ds4300-pipeline  |   [hdi.hdi_indicators] non_numeric_cells_dropped: 0 
+ds4300-pipeline  |   [hdi.hdi_indicators] null_key_rows_removed: 0 
+ds4300-pipeline  |   [hdi.hdi_indicators] rows_before_dedup: 214,442 
+ds4300-pipeline  |   [hdi.hdi_indicators] exact_duplicates_removed: 0 
+ds4300-pipeline  |   [hdi.hdi_indicators] key_conflicts_removed: 0 - key=iso3,metric,year
+ds4300-pipeline  |   [hdi.hdi_indicators] rows_written: 214,442 
+ds4300-pipeline  | 
+ds4300-pipeline  | == REST Countries  (s3a://development-lakehouse/raw/countries/2026-12-14)
+ds4300-pipeline  |   [countries.countries_raw] source_format: 0 - jsonl
+ds4300-pipeline  |   [countries.countries_raw] raw_records: 254 
+ds4300-pipeline  |   [countries.countries] null_key_rows_removed: 4 
+ds4300-pipeline  |   [countries.countries] rows_before_dedup: 250 
+ds4300-pipeline  |   [countries.countries] exact_duplicates_removed: 0 
+ds4300-pipeline  |   [countries.countries] key_conflicts_removed: 0 - key=alpha_3
+ds4300-pipeline  |   [countries.countries] non_iso3_codes: 0 
+ds4300-pipeline  |   [countries.countries] non_sovereign_flagged: 53 
+ds4300-pipeline  |   [countries.countries] rows_written: 250 
+ds4300-pipeline  |   [countries.country_borders] rows_before_dedup: 648 
+ds4300-pipeline  |   [countries.country_borders] exact_duplicates_removed: 0 
+ds4300-pipeline  |   [countries.country_borders] key_conflicts_removed: 0 - key=alpha_3,border_alpha_3
+ds4300-pipeline  |   [countries.country_borders] rows_written: 648 
+ds4300-pipeline  |   [countries.country_continents] rows_before_dedup: 253 
+ds4300-pipeline  |   [countries.country_continents] exact_duplicates_removed: 0 
+ds4300-pipeline  |   [countries.country_continents] key_conflicts_removed: 0 - key=alpha_3,continent
+ds4300-pipeline  |   [countries.country_continents] rows_written: 253 
+ds4300-pipeline  |   [countries.country_timezones] rows_before_dedup: 340 
+ds4300-pipeline  |   [countries.country_timezones] exact_duplicates_removed: 0 
+ds4300-pipeline  |   [countries.country_timezones] key_conflicts_removed: 0 - key=alpha_3,utc_offset
+ds4300-pipeline  |   [countries.country_timezones] rows_written: 340 
+ds4300-pipeline  |   [countries.country_languages] rows_before_dedup: 417 
+ds4300-pipeline  |   [countries.country_languages] exact_duplicates_removed: 0 
+ds4300-pipeline  |   [countries.country_languages] key_conflicts_removed: 0 - key=alpha_3,language_bcp47
+ds4300-pipeline  |   [countries.country_languages] rows_written: 417 
+ds4300-pipeline  |   [countries.country_currencies] rows_before_dedup: 271 
+ds4300-pipeline  |   [countries.country_currencies] exact_duplicates_removed: 0 
+ds4300-pipeline  |   [countries.country_currencies] key_conflicts_removed: 0 - key=alpha_3,currency_code
+ds4300-pipeline  |   [countries.country_currencies] rows_written: 271 
+ds4300-pipeline  |   [countries.country_capitals] rows_before_dedup: 250 
+ds4300-pipeline  |   [countries.country_capitals] exact_duplicates_removed: 0 
+ds4300-pipeline  |   [countries.country_capitals] key_conflicts_removed: 0 - key=alpha_3,capital_name
+ds4300-pipeline  |   [countries.country_capitals] rows_written: 250 
+ds4300-pipeline  |   [countries.country_gini] rows_before_dedup: 735 
+ds4300-pipeline  |   [countries.country_gini] exact_duplicates_removed: 0 
+ds4300-pipeline  |   [countries.country_gini] key_conflicts_removed: 0 - key=alpha_3,year
+ds4300-pipeline  |   [countries.country_gini] rows_written: 735 
+ds4300-pipeline  | 
+ds4300-pipeline  | Tables in glue.silver:
+ds4300-pipeline  | +---------+------------------+-----------+
+ds4300-pipeline  | |namespace|tableName         |isTemporary|
+ds4300-pipeline  | +---------+------------------+-----------+
+ds4300-pipeline  | |silver   |country_languages |false      |
+ds4300-pipeline  | |silver   |country_gini      |false      |
+ds4300-pipeline  | |silver   |hdi_indicators    |false      |
+ds4300-pipeline  | |silver   |country_capitals  |false      |
+ds4300-pipeline  | |silver   |wdi_indicators    |false      |
+ds4300-pipeline  | |silver   |cleaning_log      |false      |
+ds4300-pipeline  | |silver   |country_borders   |false      |
+ds4300-pipeline  | |silver   |country_currencies|false      |
+ds4300-pipeline  | |silver   |countries         |false      |
+ds4300-pipeline  | |silver   |country_timezones |false      |
+ds4300-pipeline  | |silver   |country_continents|false      |
+ds4300-pipeline  | |silver   |hdi_country       |false      |
+ds4300-pipeline  | +---------+------------------+-----------+
+ds4300-pipeline  | 
+ds4300-pipeline  | ===== Step 5: integrate silver -> gold =====
+ds4300-pipeline  | 26/12/14 00:45:03 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+ds4300-pipeline  | 
+ds4300-pipeline  | === RUNNING JOIN ANALYSIS ===
+ds4300-pipeline  | 
+ds4300-pipeline  | === COUNTRY JOIN ANALYSIS ===
+ds4300-pipeline  | WDI unique codes: 265
+ds4300-pipeline  | HDI unique codes: 206
+ds4300-pipeline  | Countries unique codes: 250
+ds4300-pipeline  | Matched across all three: 195
+ds4300-pipeline  | 
+ds4300-pipeline  | WDI unmatched: 70
+ds4300-pipeline  | +------------+
+ds4300-pipeline  | |country_code|
+ds4300-pipeline  | +------------+
+ds4300-pipeline  | |ABW         |
+ds4300-pipeline  | |AFE         |
+ds4300-pipeline  | |AFW         |
+ds4300-pipeline  | |ARB         |
+ds4300-pipeline  | |ASM         |
+ds4300-pipeline  | |BMU         |
+ds4300-pipeline  | |CEB         |
+ds4300-pipeline  | |CHI         |
+ds4300-pipeline  | |CSS         |
+ds4300-pipeline  | |CUW         |
+ds4300-pipeline  | |CYM         |
+ds4300-pipeline  | |EAP         |
+ds4300-pipeline  | |EAR         |
+ds4300-pipeline  | |EAS         |
+ds4300-pipeline  | |ECA         |
+ds4300-pipeline  | |ECS         |
+ds4300-pipeline  | |EMU         |
+ds4300-pipeline  | |EUU         |
+ds4300-pipeline  | |FCV         |
+ds4300-pipeline  | |FRO         |
+ds4300-pipeline  | |GIB         |
+ds4300-pipeline  | |GRL         |
+ds4300-pipeline  | |GUM         |
+ds4300-pipeline  | |HIC         |
+ds4300-pipeline  | |HPC         |
+ds4300-pipeline  | |IBD         |
+ds4300-pipeline  | |IBT         |
+ds4300-pipeline  | |IDA         |
+ds4300-pipeline  | |IDB         |
+ds4300-pipeline  | |IDX         |
+ds4300-pipeline  | |IMN         |
+ds4300-pipeline  | |LAC         |
+ds4300-pipeline  | |LCN         |
+ds4300-pipeline  | |LDC         |
+ds4300-pipeline  | |LIC         |
+ds4300-pipeline  | |LMC         |
+ds4300-pipeline  | |LMY         |
+ds4300-pipeline  | |LTE         |
+ds4300-pipeline  | |MAC         |
+ds4300-pipeline  | |MAF         |
+ds4300-pipeline  | |MEA         |
+ds4300-pipeline  | |MIC         |
+ds4300-pipeline  | |MNA         |
+ds4300-pipeline  | |MNP         |
+ds4300-pipeline  | |NAC         |
+ds4300-pipeline  | |NCL         |
+ds4300-pipeline  | |OED         |
+ds4300-pipeline  | |OSS         |
+ds4300-pipeline  | |PRE         |
+ds4300-pipeline  | |PRI         |
+ds4300-pipeline  | |PSS         |
+ds4300-pipeline  | |PST         |
+ds4300-pipeline  | |PYF         |
+ds4300-pipeline  | |SAS         |
+ds4300-pipeline  | |SSA         |
+ds4300-pipeline  | |SSF         |
+ds4300-pipeline  | |SST         |
+ds4300-pipeline  | |SXM         |
+ds4300-pipeline  | |TCA         |
+ds4300-pipeline  | |TEA         |
+ds4300-pipeline  | |TEC         |
+ds4300-pipeline  | |TLA         |
+ds4300-pipeline  | |TMN         |
+ds4300-pipeline  | |TSA         |
+ds4300-pipeline  | |TSS         |
+ds4300-pipeline  | |UMC         |
+ds4300-pipeline  | |VGB         |
+ds4300-pipeline  | |VIR         |
+ds4300-pipeline  | |WLD         |
+ds4300-pipeline  | |XKX         |
+ds4300-pipeline  | +------------+
+ds4300-pipeline  | 
+ds4300-pipeline  | 
+ds4300-pipeline  | HDI unmatched: 11
+ds4300-pipeline  | +------------+
+ds4300-pipeline  | |country_code|
+ds4300-pipeline  | +------------+
+ds4300-pipeline  | |ZZA.VHHD    |
+ds4300-pipeline  | |ZZB.HHD     |
+ds4300-pipeline  | |ZZC.MHD     |
+ds4300-pipeline  | |ZZD.LHD     |
+ds4300-pipeline  | |ZZE.AS      |
+ds4300-pipeline  | |ZZF.EAP     |
+ds4300-pipeline  | |ZZG.ECA     |
+ds4300-pipeline  | |ZZH.LAC     |
+ds4300-pipeline  | |ZZI.SA      |
+ds4300-pipeline  | |ZZJ.SSA     |
+ds4300-pipeline  | |ZZK.WORLD   |
+ds4300-pipeline  | +------------+
+ds4300-pipeline  | 
+ds4300-pipeline  | 
+ds4300-pipeline  | Countries unmatched: 55
+ds4300-pipeline  | +------------+
+ds4300-pipeline  | |country_code|
+ds4300-pipeline  | +------------+
+ds4300-pipeline  | |ABW         |
+ds4300-pipeline  | |AIA         |
+ds4300-pipeline  | |ALA         |
+ds4300-pipeline  | |ASM         |
+ds4300-pipeline  | |ATA         |
+ds4300-pipeline  | |ATF         |
+ds4300-pipeline  | |BES         |
+ds4300-pipeline  | |BLM         |
+ds4300-pipeline  | |BMU         |
+ds4300-pipeline  | |BVT         |
+ds4300-pipeline  | |CCK         |
+ds4300-pipeline  | |COK         |
+ds4300-pipeline  | |CUW         |
+ds4300-pipeline  | |CXR         |
+ds4300-pipeline  | |CYM         |
+ds4300-pipeline  | |ESH         |
+ds4300-pipeline  | |FLK         |
+ds4300-pipeline  | |FRO         |
+ds4300-pipeline  | |GGY         |
+ds4300-pipeline  | |GIB         |
+ds4300-pipeline  | |GLP         |
+ds4300-pipeline  | |GRL         |
+ds4300-pipeline  | |GUF         |
+ds4300-pipeline  | |GUM         |
+ds4300-pipeline  | |HMD         |
+ds4300-pipeline  | |IMN         |
+ds4300-pipeline  | |IOT         |
+ds4300-pipeline  | |JEY         |
+ds4300-pipeline  | |MAC         |
+ds4300-pipeline  | |MAF         |
+ds4300-pipeline  | |MNP         |
+ds4300-pipeline  | |MSR         |
+ds4300-pipeline  | |MTQ         |
+ds4300-pipeline  | |MYT         |
+ds4300-pipeline  | |NCL         |
+ds4300-pipeline  | |NFK         |
+ds4300-pipeline  | |NIU         |
+ds4300-pipeline  | |PCN         |
+ds4300-pipeline  | |PRI         |
+ds4300-pipeline  | |PYF         |
+ds4300-pipeline  | |REU         |
+ds4300-pipeline  | |SGS         |
+ds4300-pipeline  | |SHN         |
+ds4300-pipeline  | |SJM         |
+ds4300-pipeline  | |SPM         |
+ds4300-pipeline  | |SXM         |
+ds4300-pipeline  | |TCA         |
+ds4300-pipeline  | |TKL         |
+ds4300-pipeline  | |TWN         |
+ds4300-pipeline  | |UMI         |
+ds4300-pipeline  | |UNK         |
+ds4300-pipeline  | |VAT         |
+ds4300-pipeline  | |VGB         |
+ds4300-pipeline  | |VIR         |
+ds4300-pipeline  | |WLF         |
+ds4300-pipeline  | +------------+
+ds4300-pipeline  | 
+ds4300-pipeline  | 
+ds4300-pipeline  | === BUILDING EDUCATION TABLE ===
+ds4300-pipeline  | Rows before missing-value filtering: 952
+ds4300-pipeline  | 
+ds4300-pipeline  | === EDUCATION INVESTMENT GOLD TABLE ===
+ds4300-pipeline  | Total rows: 787
+ds4300-pipeline  | Unique countries: 173
+ds4300-pipeline  | +------------+----+------------------+-------------------------+--------------------+------------------------+--------------------+--------+---------------+----------+----------+------------------+-------------------+---------------------------------+
+ds4300-pipeline  | |country_code|year|gdp_per_capita    |education_expenditure_pct|mean_years_schooling|expected_years_schooling|country_name        |region  |subregion      |population|landlocked|education_index   |education_shortfall|education_spending_per_capita_est|
+ds4300-pipeline  | +------------+----+------------------+-------------------------+--------------------+------------------------+--------------------+--------+---------------+----------+----------+------------------+-------------------+---------------------------------+
+ds4300-pipeline  | |DMA         |2018|9215.308540564503 |5.1536046272165          |9.768863678         |13.95177677             |Dominica            |Americas|Caribbean      |65390     |false     |0.7131781439888889|0.2868218560111111 |474.9205673588096                |
+ds4300-pipeline  | |AZE         |2019|4805.753717659173 |3.1764600276947          |10.63687038         |13.48278046             |Azerbaijan          |Asia    |Western Asia   |10273450  |true      |0.7290840254444444|0.2709159745555556 |152.65284587089565               |
+ds4300-pipeline  | |MAR         |2022|3463.1376953125   |5.91224674061277         |6.346               |14.59342003             |Morocco             |Africa  |Northern Africa|37254695  |false     |0.6169061119444444|0.38309388805555555|204.74924551404547               |
+ds4300-pipeline  | |CIV         |2022|2333.3712830125887|3.47484993934631         |4.900864477         |9.981410027             |Ivory Coast         |Africa  |Western Africa |33293101  |false     |0.4406235388722223|0.5593764611277777 |81.08115061248715                |
+ds4300-pipeline  | |SWZ         |2020|3466.5693627814517|5.32546270122803         |8.28607967          |13.54413339             |Eswatini            |Africa  |Southern Africa|1235549   |true      |0.6524285831666666|0.34757141683333337|184.6108584271244                |
+ds4300-pipeline  | |SLV         |2021|4642.607431013421 |3.57766008377075         |7.429999828         |10.99192047             |El Salvador         |Americas|Central America|6029976   |false     |0.5529977851      |0.44700221490000003|166.09671290554184               |
+ds4300-pipeline  | |ARE         |2021|44118.49362143148 |3.89404010772705         |12.77375031         |15.27495003             |United Arab Emirates|Asia    |Western Asia   |11027129  |false     |0.8500958445      |0.14990415550000002|1717.9918365435421               |
+ds4300-pipeline  | |CHL         |2018|15659.480867562766|5.473060131073           |10.98368009         |16.60621071             |Chile               |Americas|South America  |20150948  |false     |0.8274063005      |0.17259369950000003|857.0528040955821                |
+ds4300-pipeline  | |GBR         |2018|43704.316229668715|5.20438003540039         |13.24292692         |17.24762917             |United Kingdom      |Europe  |Northern Europe|66912637  |false     |0.9205317076111111|0.07946829238888886|2274.538708465131                |
+ds4300-pipeline  | |IND         |2018|1966.254551716789 |4.36374998092651         |6.20690012          |11.85103989             |India               |Asia    |Southern Asia  |1429404000|false     |0.5360922231666667|0.4639077768333333 |85.802432625508                  |
+ds4300-pipeline  | +------------+----+------------------+-------------------------+--------------------+------------------------+--------------------+--------+---------------+----------+----------+------------------+-------------------+---------------------------------+
+ds4300-pipeline  | only showing top 10 rows
+ds4300-pipeline  | 
+ds4300-pipeline  | 
+ds4300-pipeline  | === BUILDING ECONOMIC GROWTH TABLE ===
+ds4300-pipeline  | Rows before filtering: 192
+ds4300-pipeline  | 
+ds4300-pipeline  | === ECONOMIC GROWTH GOLD TABLE ===
+ds4300-pipeline  | Total countries: 186
+ds4300-pipeline  | Countries with improved HDI: 178
+ds4300-pipeline  | +------------+------------------+------------------+-----------------------+------------+--------+--------+-------+-------+------------+--------+------------------+----------+----------+----------------------------+--------------------+----------------------+----------+--------+------------+
+ds4300-pipeline  | |country_code|avg_gdp_growth    |avg_fdi           |avg_labor_participation|growth_years|hdi_2014|hdi_2024|le_2014|le_2024|country_name|region  |subregion         |population|landlocked|languages                   |hdi_change          |life_expectancy_change|start_year|end_year|hdi_improved|
+ds4300-pipeline  | +------------+------------------+------------------+-----------------------+------------+--------+--------+-------+-------+------------+--------+------------------+----------+----------+----------------------------+--------------------+----------------------+----------+--------+------------+
+ds4300-pipeline  | |GUY         |22.251167271448267|14.589135368397555|54.068200000000004     |10          |0.669   |0.773   |67.334 |70.319 |Guyana      |Americas|South America     |956044    |false     |English                     |0.10399999999999998 |2.9849999999999994    |2014      |2024    |true        |
+ds4300-pipeline  | |IRL         |7.960321444607969 |13.219025202222252|63.0551                |10          |0.923   |0.955   |81.406 |82.58  |Ireland     |Europe  |Northern Europe   |5525600   |false     |English, Irish              |0.03199999999999992 |1.1739999999999924    |2014      |2024    |true        |
+ds4300-pipeline  | |ETH         |7.580021078547053 |3.6748273653505814|71.68839999999999      |10          |0.443   |0.529   |62.927 |67.603 |Ethiopia    |Africa  |Eastern Africa    |111652998 |true      |Amharic                     |0.08600000000000002 |4.675999999999995     |2014      |2024    |true        |
+ds4300-pipeline  | |TJK         |7.351930281974707 |2.3860052883563534|38.1933                |10          |0.7     |0.731   |69.697 |71.927 |Tajikistan  |Asia    |Central Asia      |10721000  |true      |Russian, Tajik              |0.031000000000000028|2.230000000000004     |2014      |2024    |true        |
+ds4300-pipeline  | |RWA         |6.783611172944549 |2.7090396064105073|60.8692                |10          |0.525   |0.59    |65.088 |68.017 |Rwanda      |Africa  |Eastern Africa    |14418145  |true      |English, French, Kinyarwanda|0.06499999999999995 |2.929000000000002     |2014      |2024    |true        |
+ds4300-pipeline  | |MLT         |6.727760287359975 |202.47390813798617|60.5745                |10          |0.882   |0.935   |82.318 |83.467 |Malta       |Europe  |Southern Europe   |588254    |false     |English, Maltese            |0.05300000000000005 |1.149000000000001     |2014      |2024    |true        |
+ds4300-pipeline  | |BGD         |6.294259280410303 |0.6032976207997727|59.1773                |10          |0.595   |0.678   |70.016 |74.93  |Bangladesh  |Asia    |Southern Asia     |169828911 |false     |Bengali                     |0.08300000000000007 |4.9140000000000015    |2014      |2024    |true        |
+ds4300-pipeline  | |TKM         |6.252863477897935 |4.562889764312286 |42.5273                |10          |0.718   |0.759   |69.001 |70.201 |Turkmenistan|Asia    |Central Asia      |7057841   |true      |Russian, Turkmen            |0.041000000000000036|1.1999999999999886    |2014      |2024    |true        |
+ds4300-pipeline  | |GIN         |6.207305439648893 |4.552277231473064 |53.480599999999995     |10          |0.449   |0.51    |57.581 |60.904 |Guinea      |Africa  |Western Africa    |17521167  |false     |French                      |0.061               |3.3230000000000004    |2014      |2024    |true        |
+ds4300-pipeline  | |VNM         |6.141647687680785 |4.632372287215492 |75.49600000000001      |10          |0.706   |0.765   |73.886 |74.736 |Vietnam     |Asia    |South-Eastern Asia|102300000 |false     |Vietnamese                  |0.05900000000000005 |0.8500000000000085    |2014      |2024    |true        |
+ds4300-pipeline  | +------------+------------------+------------------+-----------------------+------------+--------+--------+-------+-------+------------+--------+------------------+----------+----------+----------------------------+--------------------+----------------------+----------+--------+------------+
+ds4300-pipeline  | only showing top 10 rows
+ds4300-pipeline  | 
+ds4300-pipeline  | 
+ds4300-pipeline  | === FINAL GOLD TABLES ===
+ds4300-pipeline  | +---------+--------------------+-----------+
+ds4300-pipeline  | |namespace|tableName           |isTemporary|
+ds4300-pipeline  | +---------+--------------------+-----------+
+ds4300-pipeline  | |gold     |economic_growth     |false      |
+ds4300-pipeline  | |gold     |education_investment|false      |
+ds4300-pipeline  | +---------+--------------------+-----------+
+ds4300-pipeline  | 
+ds4300-pipeline  | 
+ds4300-pipeline  | Gold integration completed successfully!
+ds4300-pipeline  | ===== Step 6: validate gold =====
+ds4300-pipeline  | 26/12/14 00:45:31 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in mesos/standalone/kubernetes and LOCAL_DIRS in YARN).
+ds4300-pipeline  | 
+ds4300-pipeline  | Table: glue.gold.education_investment
+ds4300-pipeline  | Total records: 787
+ds4300-pipeline  | Unique keys: 787
+ds4300-pipeline  | Duplicate keys: 0
+ds4300-pipeline  | Null keys: 0
+ds4300-pipeline  | Validation: PASSED
+ds4300-pipeline  | 
+ds4300-pipeline  | Table: glue.gold.economic_growth
+ds4300-pipeline  | Total records: 186
+ds4300-pipeline  | Unique keys: 186
+ds4300-pipeline  | Duplicate keys: 0
+ds4300-pipeline  | Null keys: 0
+ds4300-pipeline  | Validation: PASSED
+ds4300-pipeline  | 
+ds4300-pipeline  | All Gold tables passed validation!
+ds4300-pipeline  | ===== PIPELINE COMPLETE =====

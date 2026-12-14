@@ -1,0 +1,133 @@
+== queries/results/education_investment_priorities.json
+country_code | country_name | region | subregion | years_available | avg_education_index | avg_education_shortfall | avg_gdp_per_capita | avg_education_spending_pct | avg_spending_per_capita | population
+MLI | Mali | Africa | Western Africa | 5 | 0.25 | 0.75 | 985.15 | 3.41 | 33.57 | 23929000
+NER | Niger | Africa | Western Africa | 5 | 0.293 | 0.707 | 583.37 | 3.67 | 21.42 | 27522750
+TCD | Chad | Africa | Middle Africa | 5 | 0.294 | 0.706 | 924.27 | 2.4 | 22.12 | 20031602
+BFA | Burkina Faso | Africa | Western Africa | 5 | 0.317 | 0.683 | 818.08 | 5.34 | 43.64 | 22489126
+CAF | Central African Republic | Africa | Middle Africa | 5 | 0.348 | 0.652 | 465.39 | 1.89 | 8.82 | 5513282
+SEN | Senegal | Africa | Western Africa | 5 | 0.348 | 0.652 | 1503.39 | 5.48 | 82.55 | 19575061
+GIN | Guinea | Africa | Western Africa | 5 | 0.359 | 0.641 | 1135.97 | 2.15 | 24.21 | 17521167
+ETH | Ethiopia | Africa | Eastern Africa | 5 | 0.359 | 0.641 | 847.62 | 4.32 | 36.22 | 111652998
+PAK | Pakistan | Asia | Southern Asia | 5 | 0.37 | 0.63 | 1446.36 | 2.05 | 29.72 | 241499431
+BDI | Burundi | Africa | Eastern Africa | 4 | 0.373 | 0.627 | 249.21 | 5.15 | 12.83 | 12332788
+SLE | Sierra Leone | Africa | Western Africa | 5 | 0.377 | 0.623 | 856.13 | 4.99 | 42.8 | 8460512
+BEN | Benin | Africa | Western Africa | 5 | 0.385 | 0.615 | 1213.57 | 2.95 | 35.9 | 13551992
+GMB | Gambia | Africa | Western Africa | 5 | 0.394 | 0.606 | 754.58 | 2.8 | 21.2 | 2422712
+MRT | Mauritania | Africa | Western Africa | 4 | 0.402 | 0.598 | 1867.89 | 1.73 | 32.17 | 4927532
+MDG | Madagascar | Africa | Eastern Africa | 5 | 0.41 | 0.59 | 487.72 | 3.08 | 14.98 | 32658977
+MOZ | Mozambique | Africa | Eastern Africa | 5 | 0.431 | 0.569 | 517.44 | 5.98 | 30.89 | 34958973
+CIV | Ivory Coast | Africa | Western Africa | 5 | 0.433 | 0.567 | 2248.34 | 3.44 | 77.37 | 33293101
+TZA | Tanzania | Africa | Eastern Africa | 5 | 0.442 | 0.558 | 1114.24 | 3.38 | 37.49 | 70038850
+KHM | Cambodia | Asia | South-Eastern Asia | 5 | 0.468 | 0.532 | 2167.34 | 1.98 | 43.0 | 17816143
+PNG | Papua New Guinea | Oceania | Melanesia | 5 | 0.473 | 0.527 | 2656.4 | 0.98 | 25.63 | 11781559
+== queries/results/regional_growth_leaders.json
+country_code | country_name | region | subregion | regional_rank | regional_country_count | avg_gdp_growth | hdi_2014 | hdi_2024 | hdi_change | population | languages
+ETH | Ethiopia | Africa | Eastern Africa | 1 | 14 | 7.58 | 0.443 | 0.529 | 0.086 | 111652998 | Amharic
+RWA | Rwanda | Africa | Eastern Africa | 2 | 14 | 6.78 | 0.525 | 0.59 | 0.065 | 14418145 | English, French, Kinyarwanda
+DJI | Djibouti | Africa | Eastern Africa | 3 | 14 | 5.48 | 0.458 | 0.518 | 0.06 | 1066809 | Arabic, French
+TZA | Tanzania | Africa | Eastern Africa | 4 | 14 | 5.25 | 0.519 | 0.568 | 0.049 | 70038850 | English, Swahili
+COD | DRC | Africa | Middle Africa | 1 | 9 | 4.88 | 0.466 | 0.531 | 0.065 | 116452000 | French, Kongo, Lingala, Luba-Lulua, Swahili
+CMR | Cameroon | Africa | Middle Africa | 2 | 9 | 3.54 | 0.562 | 0.593 | 0.031 | 29442327 | English, French
+CAF | Central African Republic | Africa | Middle Africa | 3 | 9 | 2.5 | 0.314 | 0.43 | 0.116 | 5513282 | French, Sango
+EGY | Egypt | Africa | Northern Africa | 1 | 6 | 4.34 | 0.686 | 0.739 | 0.053 | 108613296 | Arabic
+SWZ | Eswatini | Africa | Southern Africa | 1 | 6 | 2.29 | 0.593 | 0.684 | 0.091 | 1235549 | English, Swazi
+BWA | Botswana | Africa | Southern Africa | 2 | 6 | 2.28 | 0.685 | 0.734 | 0.049 | 2515633 | English, Tswana
+GIN | Guinea | Africa | Western Africa | 1 | 16 | 6.21 | 0.449 | 0.51 | 0.061 | 17521167 | French
+CIV | Ivory Coast | Africa | Western Africa | 2 | 16 | 6.01 | 0.506 | 0.587 | 0.081 | 33293101 | French
+NER | Niger | Africa | Western Africa | 3 | 16 | 5.59 | 0.378 | 0.464 | 0.086 | 27522750 | French
+BEN | Benin | Africa | Western Africa | 4 | 16 | 5.54 | 0.501 | 0.513 | 0.012 | 13551992 | French
+DOM | Dominican Republic | Americas | Caribbean | 1 | 13 | 4.81 | 0.737 | 0.787 | 0.05 | 11532151 | Spanish
+LCA | Saint Lucia | Americas | Caribbean | 2 | 13 | 2.5 | 0.747 | 0.752 | 0.005 | 184100 | English
+GRD | Grenada | Americas | Caribbean | 3 | 13 | 2.48 | 0.791 | 0.811 | 0.02 | 109021 | English
+VCT | Saint Vincent and the Grenadines | Americas | Caribbean | 4 | 13 | 2.27 | 0.757 | 0.805 | 0.048 | 109296 | English
+PAN | Panama | Americas | Central America | 1 | 7 | 4.22 | 0.8 | 0.84 | 0.04 | 4064780 | Spanish
+CRI | Costa Rica | Americas | Central America | 2 | 7 | 3.6 | 0.799 | 0.835 | 0.036 | 5160700 | Spanish
+USA | United States | Americas | North America | 1 | 3 | 2.51 | 0.926 | 0.939 | 0.013 | 341784857 | English
+GUY | Guyana | Americas | South America | 1 | 12 | 22.25 | 0.669 | 0.773 | 0.104 | 956044 | English
+PRY | Paraguay | Americas | South America | 2 | 12 | 2.79 | 0.733 | 0.764 | 0.031 | 6109644 | Guarani, Spanish
+COL | Colombia | Americas | South America | 3 | 12 | 2.54 | 0.763 | 0.797 | 0.034 | 53399171 | Spanish
+TJK | Tajikistan | Asia | Central Asia | 1 | 5 | 7.35 | 0.7 | 0.731 | 0.031 | 10721000 | Russian, Tajik
+TKM | Turkmenistan | Asia | Central Asia | 2 | 5 | 6.25 | 0.718 | 0.759 | 0.041 | 7057841 | Russian, Turkmen
+CHN | China | Asia | Eastern Asia | 1 | 5 | 5.79 | 0.741 | 0.809 | 0.068 | 1404890000 | Chinese
+MNG | Mongolia | Asia | Eastern Asia | 2 | 5 | 3.75 | 0.727 | 0.767 | 0.04 | 3591120 | Mongolian
+VNM | Vietnam | Asia | South-Eastern Asia | 1 | 11 | 6.14 | 0.706 | 0.765 | 0.059 | 102300000 | Vietnamese
+KHM | Cambodia | Asia | South-Eastern Asia | 2 | 11 | 5.56 | 0.562 | 0.627 | 0.065 | 17816143 | Khmer
+PHL | Philippines | Asia | South-Eastern Asia | 3 | 11 | 4.79 | 0.681 | 0.721 | 0.04 | 114849400 | English, Filipino
+BGD | Bangladesh | Asia | Southern Asia | 1 | 9 | 6.29 | 0.595 | 0.678 | 0.083 | 169828911 | Bengali
+MDV | Maldives | Asia | Southern Asia | 2 | 9 | 5.97 | 0.737 | 0.777 | 0.04 | 515132 | Divehi
+IND | India | Asia | Southern Asia | 3 | 9 | 5.92 | 0.625 | 0.699 | 0.074 | 1429404000 | English, Hindi, Tamil
+GEO | Georgia | Asia | Western Asia | 1 | 15 | 5.62 | 0.802 | 0.85 | 0.048 | 3657000 | Georgian
+TUR | Turkey | Asia | Western Asia | 2 | 15 | 4.92 | 0.814 | 0.861 | 0.047 | 86092168 | Turkish
+ARM | Armenia | Asia | Western Asia | 3 | 15 | 4.91 | 0.767 | 0.807 | 0.04 | 3103900 | Armenian
+ISR | Israel | Asia | Western Asia | 4 | 15 | 3.57 | 0.906 | 0.911 | 0.005 | 10310300 | Arabic, Hebrew
+POL | Poland | Europe | Central Europe | 1 | 6 | 3.69 | 0.871 | 0.915 | 0.044 | 37212000 | Polish
+SVN | Slovenia | Europe | Central Europe | 2 | 6 | 2.96 | 0.906 | 0.935 | 0.029 | 2138751 | Slovenian
+MDA | Moldova | Europe | Eastern Europe | 1 | 4 | 1.86 | 0.759 | 0.807 | 0.048 | 2365600 | Romanian
+IRL | Ireland | Europe | Northern Europe | 1 | 10 | 7.96 | 0.923 | 0.955 | 0.032 | 5525600 | English, Irish
+LTU | Lithuania | Europe | Northern Europe | 2 | 10 | 3.24 | 0.87 | 0.893 | 0.023 | 2890874 | Lithuanian
+ISL | Iceland | Europe | Northern Europe | 3 | 10 | 3.04 | 0.955 | 0.974 | 0.019 | 397710 | Icelandic
+HRV | Croatia | Europe | Southeast Europe | 1 | 8 | 3.43 | 0.848 | 0.891 | 0.043 | 3874993 | Croatian
+MNE | Montenegro | Europe | Southeast Europe | 2 | 8 | 3.37 | 0.828 | 0.87 | 0.042 | 622902 | Montenegrin
+MLT | Malta | Europe | Southern Europe | 1 | 7 | 6.73 | 0.882 | 0.935 | 0.053 | 588254 | English, Maltese
+CYP | Cyprus | Europe | Southern Europe | 2 | 7 | 5.24 | 0.872 | 0.933 | 0.061 | 996600 | Greek, Turkish
+NLD | Netherlands | Europe | Western Europe | 1 | 6 | 1.98 | 0.94 | 0.959 | 0.019 | 18192693 | Dutch
+CHE | Switzerland | Europe | Western Europe | 2 | 6 | 1.89 | 0.956 | 0.97 | 0.014 | 9175991 | French, Italian, Romansh, Swiss German
+NZL | New Zealand | Oceania | Australia and New Zealand | 1 | 2 | 2.48 | 0.925 | 0.94 | 0.015 | 4993923 | English, Maori, New Zealand Sign Language
+PNG | Papua New Guinea | Oceania | Melanesia | 1 | 4 | 2.95 | 0.535 | 0.587 | 0.052 | 11781559 | English, Hiri Motu, Tok Pisin
+KIR | Kiribati | Oceania | Micronesia | 1 | 5 | 4.89 | 0.609 | 0.67 | 0.061 | 120740 | English, Gilbertese
+MHL | Marshall Islands | Oceania | Micronesia | 2 | 5 | 2.05 | 0.676 | 0.715 | 0.039 | 37548 | English, Marshallese
+WSM | Samoa | Oceania | Polynesia | 1 | 3 | 3.12 | 0.696 | 0.727 | 0.031 | 205557 | English, Samoan
+== queries/results/workforce_and_market_comparison.json
+country_code | country_name | region | subregion | gdp_growth | labor_participation | life_expectancy | hdi_2024 | hdi_improvement | avg_fdi | population | languages | landlocked
+ISL | Iceland | Europe | Northern Europe | 3.04 | 75.4 | 83.01 | 0.974 | 0.019 | -1.3 | 397710 | Icelandic | false
+CHE | Switzerland | Europe | Western Europe | 1.89 | 67.97 | 84.09 | 0.97 | 0.014 | -2.75 | 9175991 | French, Italian, Romansh, Swiss German | true
+NLD | Netherlands | Europe | Western Europe | 1.98 | 66.75 | 82.3 | 0.959 | 0.019 | -0.68 | 18192693 | Dutch | false
+IRL | Ireland | Europe | Northern Europe | 7.96 | 63.06 | 82.58 | 0.955 | 0.032 | 13.22 | 5525600 | English, Irish | false
+NZL | New Zealand | Oceania | Australia and New Zealand | 2.48 | 70.23 | 82.25 | 0.94 | 0.015 | 1.54 | 4993923 | English, Maori, New Zealand Sign Language | false
+USA | United States | Americas | North America | 2.51 | 62.16 | 79.46 | 0.939 | 0.013 | 1.62 | 341784857 | English | false
+MLT | Malta | Europe | Southern Europe | 6.73 | 60.57 | 83.47 | 0.935 | 0.053 | 202.47 | 588254 | English, Maltese | false
+SVN | Slovenia | Europe | Central Europe | 2.96 | 58.16 | 81.78 | 0.935 | 0.029 | 2.95 | 2138751 | Slovenian | false
+CYP | Cyprus | Europe | Southern Europe | 5.24 | 65.88 | 81.82 | 0.933 | 0.061 | 60.5 | 996600 | Greek, Turkish | false
+POL | Poland | Europe | Central Europe | 3.69 | 57.99 | 78.81 | 0.915 | 0.044 | 3.74 | 37212000 | Polish | false
+ISR | Israel | Asia | Western Asia | 3.57 | 64.91 | 82.73 | 0.911 | 0.005 | 4.15 | 10310300 | Arabic, Hebrew | false
+LTU | Lithuania | Europe | Northern Europe | 3.24 | 61.74 | 76.17 | 0.893 | 0.023 | 4.21 | 2890874 | Lithuanian | false
+HRV | Croatia | Europe | Southeast Europe | 3.43 | 51.71 | 78.75 | 0.891 | 0.043 | 4.06 | 3874993 | Croatian | false
+MNE | Montenegro | Europe | Southeast Europe | 3.37 | 53.66 | 77.25 | 0.87 | 0.042 | 10.21 | 622902 | Montenegrin | false
+TUR | Turkey | Asia | Western Asia | 4.92 | 52.36 | 77.42 | 0.861 | 0.047 | 1.39 | 86092168 | Turkish | false
+GEO | Georgia | Asia | Western Asia | 5.62 | 64.14 | 74.66 | 0.85 | 0.048 | 8.0 | 3657000 | Georgian | false
+PAN | Panama | Americas | Central America | 4.22 | 66.08 | 79.78 | 0.84 | 0.04 | 4.6 | 4064780 | Spanish | false
+CRI | Costa Rica | Americas | Central America | 3.6 | 60.72 | 81.0 | 0.835 | 0.036 | 5.13 | 5160700 | Spanish | false
+CHN | China | Asia | Eastern Asia | 5.79 | 67.11 | 78.02 | 0.809 | 0.068 | 1.31 | 1404890000 | Chinese | false
+ARM | Armenia | Asia | Western Asia | 4.91 | 60.67 | 75.85 | 0.807 | 0.04 | 2.09 | 3103900 | Armenian | true
+MDA | Moldova | Europe | Eastern Europe | 1.86 | 70.25 | 71.33 | 0.807 | 0.048 | 2.56 | 2365600 | Romanian | true
+VCT | Saint Vincent and the Grenadines | Americas | Caribbean | 2.27 | 67.25 | 71.38 | 0.805 | 0.048 | 10.8 | 109296 | English | false
+COL | Colombia | Americas | South America | 2.54 | 64.72 | 77.91 | 0.797 | 0.034 | 3.95 | 53399171 | Spanish | false
+DOM | Dominican Republic | Americas | Caribbean | 4.81 | 63.15 | 73.87 | 0.787 | 0.05 | 3.52 | 11532151 | Spanish | false
+MDV | Maldives | Asia | Southern Asia | 5.97 | 60.54 | 81.29 | 0.777 | 0.04 | 11.35 | 515132 | Divehi | false
+GUY | Guyana | Americas | South America | 22.25 | 54.07 | 70.32 | 0.773 | 0.104 | 14.59 | 956044 | English | false
+MNG | Mongolia | Asia | Eastern Asia | 3.75 | 61.09 | 71.99 | 0.767 | 0.04 | 7.31 | 3591120 | Mongolian | true
+VNM | Vietnam | Asia | South-Eastern Asia | 6.14 | 75.5 | 74.74 | 0.765 | 0.059 | 4.63 | 102300000 | Vietnamese | false
+PRY | Paraguay | Americas | South America | 2.79 | 70.68 | 73.98 | 0.764 | 0.031 | 1.79 | 6109644 | Guarani, Spanish | true
+TKM | Turkmenistan | Asia | Central Asia | 6.25 | 42.53 | 70.2 | 0.759 | 0.041 | 4.56 | 7057841 | Russian, Turkmen | true
+LCA | Saint Lucia | Americas | Caribbean | 2.5 | 67.19 | 72.85 | 0.752 | 0.005 | 5.56 | 184100 | English | false
+EGY | Egypt | Africa | Northern Africa | 4.34 | 44.08 | 71.81 | 0.739 | 0.053 | 3.3 | 108613296 | Arabic | false
+BWA | Botswana | Africa | Southern Africa | 2.28 | 64.08 | 69.29 | 0.734 | 0.049 | 1.64 | 2515633 | English, Tswana | true
+TJK | Tajikistan | Asia | Central Asia | 7.35 | 38.19 | 71.93 | 0.731 | 0.031 | 2.39 | 10721000 | Russian, Tajik | true
+WSM | Samoa | Oceania | Polynesia | 3.12 | 48.96 | 71.83 | 0.727 | 0.031 | 0.89 | 205557 | English, Samoan | false
+PHL | Philippines | Asia | South-Eastern Asia | 4.79 | 59.6 | 69.95 | 0.721 | 0.04 | 2.41 | 114849400 | English, Filipino | false
+IND | India | Asia | Southern Asia | 5.92 | 53.13 | 72.24 | 0.699 | 0.074 | 1.58 | 1429404000 | English, Hindi, Tamil | false
+SWZ | Eswatini | Africa | Southern Africa | 2.29 | 50.6 | 64.26 | 0.684 | 0.091 | 1.06 | 1235549 | English, Swazi | true
+BGD | Bangladesh | Asia | Southern Asia | 6.29 | 59.18 | 74.93 | 0.678 | 0.083 | 0.6 | 169828911 | Bengali | false
+KHM | Cambodia | Asia | South-Eastern Asia | 5.56 | 81.59 | 70.82 | 0.627 | 0.065 | 9.37 | 17816143 | Khmer | false
+CMR | Cameroon | Africa | Middle Africa | 3.54 | 67.44 | 63.97 | 0.593 | 0.031 | 2.01 | 29442327 | English, French | false
+RWA | Rwanda | Africa | Eastern Africa | 6.78 | 60.87 | 68.02 | 0.59 | 0.065 | 2.71 | 14418145 | English, French, Kinyarwanda | true
+CIV | Ivory Coast | Africa | Western Africa | 6.01 | 66.25 | 62.11 | 0.587 | 0.081 | 1.86 | 33293101 | French | false
+PNG | Papua New Guinea | Oceania | Melanesia | 2.95 | 51.09 | 66.26 | 0.587 | 0.052 | 0.54 | 11781559 | English, Hiri Motu, Tok Pisin | false
+TZA | Tanzania | Africa | Eastern Africa | 5.25 | 83.72 | 67.21 | 0.568 | 0.049 | 1.96 | 70038850 | English, Swahili | false
+COD | DRC | Africa | Middle Africa | 4.88 | 64.41 | 62.07 | 0.531 | 0.065 | 2.93 | 116452000 | French, Kongo, Lingala, Luba-Lulua, Swahili | false
+ETH | Ethiopia | Africa | Eastern Africa | 7.58 | 71.69 | 67.6 | 0.529 | 0.086 | 3.67 | 111652998 | Amharic | true
+DJI | Djibouti | Africa | Eastern Africa | 5.48 | 32.0 | 66.2 | 0.518 | 0.06 | 4.99 | 1066809 | Arabic, French | false
+BEN | Benin | Africa | Western Africa | 5.54 | 75.12 | 60.96 | 0.513 | 0.012 | 1.62 | 13551992 | French | false
+GIN | Guinea | Africa | Western Africa | 6.21 | 53.48 | 60.9 | 0.51 | 0.061 | 4.55 | 17521167 | French | false
+NER | Niger | Africa | Western Africa | 5.59 | 75.38 | 61.43 | 0.464 | 0.086 | 4.15 | 27522750 | French | true
+CAF | Central African Republic | Africa | Middle Africa | 2.5 | 73.27 | 57.67 | 0.43 | 0.116 | 0.41 | 5513282 | French, Sango | true

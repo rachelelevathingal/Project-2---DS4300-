@@ -25,6 +25,7 @@ do
     found=false
 
     for id in $existing_ids; do
+        [ "$id" = "None" ] && continue
         saved_name=$(docker exec spark-iceberg aws athena \
             get-named-query --named-query-id "$id" \
             --query 'NamedQuery.Name' --output text)
