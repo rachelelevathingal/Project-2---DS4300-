@@ -67,7 +67,9 @@ def get_spark(app_name="step4-silver-cleaning") -> SparkSession:
 
     b = (SparkSession.builder.appName(app_name)
          .config("spark.sql.session.timeZone", "UTC")
-         .config("spark.sql.shuffle.partitions", env("SHUFFLE_PARTITIONS", "16")))  # 200 default is overkill locally
+         .config("spark.sql.shuffle.partitions", env("SHUFFLE_PARTITIONS", "16"))
+         .config("spark.sql.adaptive.fetchShuffleBlocksInBatch", "false")          # avoids the batch-fetch path that crashed
+         .config("spark.local.dir", "/tmp/spark"))  # 200 default is overkill locally
 
     if CATALOG_TYPE != "floci":
         # Outside the class container: configure Iceberg + S3 ourselves.
